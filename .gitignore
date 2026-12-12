@@ -1,0 +1,15 @@
+data/
+runs/
+logs/
+__pycache__/
+*.egg-info/
+.ipynb_checkpoints/
+*.pt
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+build/
+dist/

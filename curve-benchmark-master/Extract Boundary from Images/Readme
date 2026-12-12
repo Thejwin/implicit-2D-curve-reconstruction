@@ -1,0 +1,20 @@
+The code is written in Processing 3, which is a cross-platform simple and easy to use open-source tool.
+Please go to "https://processing.org/download/" for installing Processing 3
+
+How to run:
+
+1. Open Processing IDE
+2. Create a new project (File->New) or download the PDE file
+3. Copy the code (if you created a new project) to the interface and click run
+
+The program will create three directories: 
+1. Output --> Image representation of extracted boundaries
+2. TextFiles  --> A set of "x y" coordinates of sampled points
+3. EdgeFiles --> A set of "x1 y1 x2 y2" which represents an edge between points (x1,y1) and (x2,y2)
+
+The foreground and background pixels are black and white respectively. To avoid hanging edges (created due to a single pixel protrusing from the shape), we are resizing the input images.
+
+Edit the following variables appropriately:
+
+1. resizefactor --> to edit the resizing factor. Set as "1" if there are no hanging pixels. otherwise multiply with appropriate value to make it non-hanging.
+2. path --> path in which the input binary images are located.

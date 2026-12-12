@@ -1,0 +1,33 @@
+# Proposed method: Occupancy-Guided Delaunay Graph Network
+name: ogdgn
+model:
+  model: ogdgn
+  grid: 64
+  c_pt: 64
+  c_feat: 32
+  hidden: 128
+  fourier: 6
+  mp_layers: 4
+  use_grid: true       # ablation: global context from the grid encoder
+  use_field: true      # ablation: occupancy probes across each edge
+  use_classical: true  # ablation: crust / NN-crust / Gabriel / beta-skeleton indicator features
+  use_offset: true     # ablation: denoising head
+  field_delta: 1.5     # probe distance in grid cells
+data:                  # synthetic training distribution
+  n_min: 40
+  n_max: 900
+  p_clean: 0.35
+  sigma_max: 0.02
+  p_no_outlier: 0.6
+  outlier_max: 0.10
+  p_nonuniform: 0.3
+  p_two: 0.25
+  p_hole: 0.15
+train:
+  train_size: 4000     # samples per epoch (regenerated every epoch)
+  val_size: 400
+  epochs: 40
+  batch_size: 16
+  lr: 1.0e-3
+  weight_decay: 1.0e-4
+  loss_weights: {edge: 1.0, edge_pos_weight: 2.0, occ: 1.0, node: 0.2, offset: 0.5}

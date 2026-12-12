@@ -1,0 +1,52 @@
+diff --git a/src/Reconstruct2D.cpp b/src/Reconstruct2D.cpp
+index fa866fe..237616f 100644
+--- a/src/Reconstruct2D.cpp
++++ b/src/Reconstruct2D.cpp
+@@ -14,6 +14,9 @@
+ using namespace std;
+ using namespace casa;
+ 
++namespace stretchdenoise
++{
++
+ const bool DEBUG = false;
+ 
+ #define SHARPLEAF
+@@ -4615,3 +4618,4 @@ vector<float> Reconstruct2D::getEstimatedNoiseExtents()
+ 	return noise;
+ }
+ 
++}
+diff --git a/src/Reconstruct2D.h b/src/Reconstruct2D.h
+index e01899c..ff938e1 100644
+--- a/src/Reconstruct2D.h
++++ b/src/Reconstruct2D.h
+@@ -19,6 +19,9 @@
+ #include "circle.h"
+ #include "PrecTimer.h"
+ 
++namespace stretchdenoise
++{
++
+ #define PI 3.1415926
+ 
+ using namespace std;
+@@ -69,4 +72,6 @@ struct Node
+ 	vector<pair<NodePtr, int> > neighbors;
+ };
+ 
++}
++
+ #endif /* RECONSTRUCT2D_H_ */
+diff --git a/src/TestReconstruct2D.cpp b/src/TestReconstruct2D.cpp
+index 1589d3f..aea61a4 100644
+--- a/src/TestReconstruct2D.cpp
++++ b/src/TestReconstruct2D.cpp
+@@ -18,6 +18,7 @@
+ #include "Reconstruct2D.h"
+ 
+ using namespace std;
++using namespace stretchdenoise;
+ 
+ #define INIT_WIDTH 704	// for screen height of 768 not to squash square window
+ #define INIT_HEIGHT 704

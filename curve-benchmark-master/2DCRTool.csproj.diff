@@ -1,0 +1,57 @@
+--- VICUR/src/2DCRTool.csproj	2018-09-17 10:33:30.529771690 +0200
++++ 2DCRTool.csproj	2018-09-17 11:00:08.991131343 +0200
+@@ -7,7 +7,6 @@
+     <ProjectGuid>{64273671-8756-4A29-B3F0-7CC031B62FD2}</ProjectGuid>
+     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+-    <ApplicationIcon>CaR.ico</ApplicationIcon>
+     <AssemblyKeyContainerName />
+     <AssemblyName>CRA</AssemblyName>
+     <AssemblyOriginatorKeyFile />
+@@ -21,7 +20,7 @@
+     <StartupObject />
+     <FileUpgradeFlags>
+     </FileUpgradeFlags>
+-    <TargetFrameworkVersion>v3.0</TargetFrameworkVersion>
++    <TargetFrameworkVersion>v4.6</TargetFrameworkVersion>
+     <UpgradeBackupLocation>
+     </UpgradeBackupLocation>
+     <OldToolsVersion>0.0</OldToolsVersion>
+@@ -186,11 +185,6 @@
+     <Compile Include="PropertiesDialog.cs">
+       <SubType>Form</SubType>
+     </Compile>
+-    <Compile Include="Properties\Resources.Designer.cs">
+-      <AutoGen>True</AutoGen>
+-      <DesignTime>True</DesignTime>
+-      <DependentUpon>Resources.resx</DependentUpon>
+-    </Compile>
+     <Compile Include="Sampling.cs">
+       <SubType>Code</SubType>
+     </Compile>
+@@ -237,18 +231,12 @@
+       <SubType>Code</SubType>
+     </Compile>
+     <Content Include="App.ico" />
+-    <Content Include="CaR.ico" />
+     <EmbeddedResource Include="2DCRTool.resx">
+       <DependentUpon>2DCRTool.cs</DependentUpon>
+     </EmbeddedResource>
+-    <EmbeddedResource Include="Properties\Resources.resx">
+-      <Generator>ResXFileCodeGenerator</Generator>
+-      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+-    </EmbeddedResource>
+   </ItemGroup>
+   <ItemGroup>
+     <None Include="2DCRTool_TemporaryKey.pfx" />
+-    <None Include="app.config" />
+   </ItemGroup>
+   <ItemGroup>
+     <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+@@ -262,4 +250,4 @@
+     <PreBuildEvent />
+     <PostBuildEvent />
+   </PropertyGroup>
+-</Project>
+\ No newline at end of file
++</Project>

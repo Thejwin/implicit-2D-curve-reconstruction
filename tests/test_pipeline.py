@@ -1,0 +1,102 @@
+"""Fast smoke tests: python -m pytest -q"""
+import numpy as np
+import torch
+
+from curverecon import methods as M
+from curverecon.data import random_training_sample, sample_scene
+from curverecon.decode import extract_curves
+from curverecon.features import EDGE_FEATS, NODE_FEATS, build_graph
+from curverecon.geometry import arclength_resample, edges_to_polylines, gt_edges
+from curverecon.metrics import evaluate
+from curverecon.models import OGDGN, OccNet
+from curverecon.train import occupancy_queries
+
+
+def circle(n=200, r=0.35):
+    t = np.linspace(0, 2 * np.pi, n, endpoint=False)
+    return np.c_[r * np.cos(t), r * np.sin(t)]
+
+
+def dense_sample(n=150, seed=0):
+    return sample_scene([circle(800)], np.random.default_rng(seed), n)
+
+
+def test_edges_to_polylines_cycle_and_path():
+    paths, closed = edges_to_polylines(np.array([[0, 1], [1, 2], [2, 0], [3, 4], [4, 5]]), 6)
+    assert sorted(closed) == [False, True]
+    assert sorted(len(p) for p in paths) == [3, 3]
+
+
+def test_crust_recovers_dense_circle():
+    s = dense_sample()
+    r = evaluate(M.crust(s['P']), s)
+    assert r['edge_f1'] > 0.99 and r['topo_correct'] == 1.0 and r['iou'] > 0.97
+
+
+def test_oracle_is_perfect():
+    s = dense_sample()
+    r = evaluate(M.gt_recon(s), s)
+    assert r['edge_f1'] == 1.0 and r['exact'] == 1.0 and r['chamfer'] < 2e-3
+
+
+def test_classical_methods_run():
+    s = dense_sample()
+    for f in (M.nn_crust, M.beta_skeleton, M.gabriel, M.alpha_shape):
+        r = evaluate(f(s['P']), s)
+        assert r['edge_f1'] > 0.9, f.__name__
+
+
+def test_graph_features_and_labels():
+    s = random_training_sample(np.random.default_rng(3))
+    g = build_graph(s['P'], s)
+    assert g['node_feat'].shape == (len(s['P']), len(NODE_FEATS))
+    assert g['edge_feat'].shape == (len(g['edges']), len(EDGE_FEATS))
+    assert np.isfinite(g['edge_feat']).all() and np.isfinite(g['node_feat']).all()
+    assert 0 < g['edge_y'].sum() <= g['n_gt_edges']
+
+
+def test_decoder_with_perfect_probabilities():
+    s = dense_sample()
+    g = build_graph(s['P'], s)
+    E = extract_curves(s['P'], g['edges'], g['edge_y'] * 0.98 + 0.01)
+    r = evaluate(M.recon_from_edges(s['P'], E), s)
+    assert r['edge_f1'] == 1.0 and r['topo_correct'] == 1.0
+
+
+def test_decoder_repairs_a_gap():
+    s = dense_sample()
+    g = build_graph(s['P'], s)
+    prob = g['edge_y'] * 0.98 + 0.01
+    prob[np.flatnonzero(g['edge_y'])[:3]] = 0.2   # three weak true edges -> fixed by phase 2
+    E = extract_curves(s['P'], g['edges'], prob)
+    assert evaluate(M.recon_from_edges(s['P'], E), s)['topo_correct'] == 1.0
+
+
+def test_models_forward_backward():
+    rng = np.random.default_rng(0)
+    graphs, qs = [], []
+    for _ in range(2):
+        s = random_training_sample(rng)
+        graphs.append(build_graph(s['P'], s)); qs.append(occupancy_queries(s['curves'], rng, 64))
+    b = M.to_batch(graphs, 'cpu', with_targets=True, queries=qs)
+    for model in (OGDGN(grid=32, hidden=32, mp_layers=2), OccNet(grid=32, hidden=32),
+                  OGDGN(grid=32, hidden=32, use_grid=False, use_field=False, use_offset=False)):
+        out = model(b)
+        loss = sum(v.float().mean() for k, v in out.items() if k != 'fmap' and v is not None)
+        loss.backward()
+        if 'edge' in out:
+            assert out['edge'].shape == (len(b['edges']),)
+
+
+def test_gt_edges_counts():
+    par = np.r_[np.linspace(0, 1, 10, endpoint=False), np.linspace(0, 1, 5, endpoint=False), 0]
+    cid = np.r_[np.zeros(10, int), np.ones(5, int), -1]
+    assert len(gt_edges(par, cid)) == 15
+
+
+def test_resample_length():
+    G = arclength_resample(circle(50), 100)
+    assert G.shape == (100, 2)
+
+
+torch.set_num_threads(2)

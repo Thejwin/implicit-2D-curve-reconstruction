@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with CurveBenchmark -->
+<svg
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:cc="http://creativecommons.org/ns#"
+	xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+	xmlns:svg="http://www.w3.org/2000/svg"
+	xmlns="http://www.w3.org/2000/svg"
+	xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+	xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+	width="1000"
+	height="1000"
+	id="svg2"
+	version="1.1"
+	sodipodi:docname="manifold/stretchdenoise-mc29.txt">
+<defs
+	id="defs4" />
+<metadata
+	id="metadata7">
+	<rdf:RDF>
+		<cc:Work
+			rdf:about="">
+			<dc:format>image/svg+xml</dc:format>
+			<dc:type
+				rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+			<dc:title></dc:title>
+		</cc:Work>
+	</rdf:RDF>
+</metadata>
+<g
+	inkscape:label="Layer 1"
+	inkscape:groupmode="layer"
+	id="layer1">
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 246.047,606.006 180.127,585.871 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 57.1422,400.891 99.107,230.047 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 57.1422,400.891 159.536,519.374 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 99.107,230.047 149.243,214.847 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 149.243,214.847 185.963,140.464 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 185.963,140.464 270.413,28.5581 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 270.413,28.5581 419.787,4 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 482.696,197.166 159.536,519.374 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 482.696,197.166 440.993,100.167 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 440.993,100.167 419.787,4 z" id="boundary" inkscape:connector-curvature="0" />
+	<circle cx="377.867" cy="814.734" r="4" fill="#0" id="circle0"/>
+	<circle cx="310.125" cy="818.396" r="4" fill="#0" id="circle1"/>
+	<circle cx="306.463" cy="728.679" r="4" fill="#0" id="circle2"/>
+	<circle cx="308.294" cy="679.242" r="4" fill="#0" id="circle3"/>
+	<circle cx="300.969" cy="635.298" r="4" fill="#0" id="circle4"/>
+	<circle cx="246.047" cy="606.006" r="4" fill="#0" id="circle5"/>
+	<circle cx="180.127" cy="585.871" r="4" fill="#0" id="circle6"/>
+	<circle cx="125.206" cy="541.928" r="4" fill="#0" id="circle7"/>
+	<circle cx="41.0849" cy="489.36" r="4" fill="#0" id="circle8"/>
+	<circle cx="57.1422" cy="400.891" r="4" fill="#0" id="circle9"/>
+	<circle cx="4" cy="300.759" r="4" fill="#0" id="circle10"/>
+	<circle cx="49.5596" cy="270.037" r="4" fill="#0" id="circle11"/>
+	<circle cx="60.1552" cy="293.34" r="4" fill="#0" id="circle12"/>
+	<circle cx="98.2959" cy="316.653" r="4" fill="#0" id="circle13"/>
+	<circle cx="99.107" cy="230.047" r="4" fill="#0" id="circle14"/>
+	<circle cx="163.991" cy="281.689" r="4" fill="#0" id="circle15"/>
+	<circle cx="149.243" cy="214.847" r="4" fill="#0" id="circle16"/>
+	<circle cx="188.359" cy="183.151" r="4" fill="#0" id="circle17"/>
+	<circle cx="185.963" cy="140.464" r="4" fill="#0" id="circle18"/>
+	<circle cx="206.374" cy="81.4267" r="4" fill="#0" id="circle19"/>
+	<circle cx="212.727" cy="45.407" r="4" fill="#0" id="circle20"/>
+	<circle cx="245.58" cy="49.6397" r="4" fill="#0" id="circle21"/>
+	<circle cx="237.096" cy="21.0388" r="4" fill="#0" id="circle22"/>
+	<circle cx="270.413" cy="28.5581" r="4" fill="#0" id="circle23"/>
+	<circle cx="250.877" cy="83.5477" r="4" fill="#0" id="circle24"/>
+	<circle cx="255.11" cy="116.4" r="4" fill="#0" id="circle25"/>
+	<circle cx="262.529" cy="148.187" r="4" fill="#0" id="circle26"/>
+	<circle cx="274.18" cy="185.272" r="4" fill="#0" id="circle27"/>
+	<circle cx="286.094" cy="241.679" r="4" fill="#0" id="circle28"/>
+	<circle cx="297.493" cy="290.163" r="4" fill="#0" id="circle29"/>
+	<circle cx="322.926" cy="309.234" r="4" fill="#0" id="circle30"/>
+	<circle cx="355.769" cy="325.127" r="4" fill="#0" id="circle31"/>
+	<circle cx="386.5" cy="306.057" r="4" fill="#0" id="circle32"/>
+	<circle cx="414.045" cy="292.537" r="4" fill="#0" id="circle33"/>
+	<circle cx="418.287" cy="261.553" r="4" fill="#0" id="circle34"/>
+	<circle cx="419.474" cy="233.195" r="4" fill="#0" id="circle35"/>
+	<circle cx="482.696" cy="197.166" r="4" fill="#0" id="circle36"/>
+	<circle cx="429.939" cy="145.001" r="4" fill="#0" id="circle37"/>
+	<circle cx="468.089" cy="130.172" r="4" fill="#0" id="circle38"/>
+	<circle cx="469.145" cy="164.08" r="4" fill="#0" id="circle39"/>
+	<circle cx="477.619" cy="189.504" r="4" fill="#0" id="circle40"/>
+	<circle cx="479.74" cy="226.589" r="4" fill="#0" id="circle41"/>
+	<circle cx="487.159" cy="256.255" r="4" fill="#0" id="circle42"/>
+	<circle cx="498.811" cy="285.931" r="4" fill="#0" id="circle43"/>
+	<circle cx="548.612" cy="301.815" r="4" fill="#0" id="circle44"/>
+	<circle cx="593.116" cy="296.517" r="4" fill="#0" id="circle45"/>
+	<circle cx="634.433" cy="273.214" r="4" fill="#0" id="circle46"/>
+	<circle cx="650.327" cy="245.66" r="4" fill="#0" id="circle47"/>
+	<circle cx="659.867" cy="206.463" r="4" fill="#0" id="circle48"/>
+	<circle cx="667.286" cy="307.113" r="4" fill="#0" id="circle49"/>
+	<circle cx="649.271" cy="380.227" r="4" fill="#0" id="circle50"/>
+	<circle cx="614.307" cy="471.346" r="4" fill="#0" id="circle51"/>
+	<circle cx="578.278" cy="528.566" r="4" fill="#0" id="circle52"/>
+	<circle cx="463.847" cy="585.787" r="4" fill="#0" id="circle53"/>
+	<circle cx="424.641" cy="605.913" r="4" fill="#0" id="circle54"/>
+	<circle cx="385.435" cy="662.068" r="4" fill="#0" id="circle55"/>
+	<circle cx="376.96" cy="712.935" r="4" fill="#0" id="circle56"/>
+	<circle cx="381.529" cy="961.204" r="4" fill="#0" id="circle57"/>
+	<circle cx="381.529" cy="996" r="4" fill="#0" id="circle58"/>
+	<circle cx="311.957" cy="994.169" r="4" fill="#0" id="circle59"/>
+	<circle cx="311.265" cy="460.75" r="4" fill="#0" id="circle60"/>
+	<circle cx="272.19" cy="461.563" r="4" fill="#0" id="circle61"/>
+	<circle cx="258.287" cy="436.382" r="4" fill="#0" id="circle62"/>
+	<circle cx="280.543" cy="423.665" r="4" fill="#0" id="circle63"/>
+	<circle cx="309.154" cy="416.256" r="4" fill="#0" id="circle64"/>
+	<circle cx="339.876" cy="415.191" r="4" fill="#0" id="circle65"/>
+	<circle cx="366.365" cy="416.256" r="4" fill="#0" id="circle66"/>
+	<circle cx="396.031" cy="424.73" r="4" fill="#0" id="circle67"/>
+	<circle cx="416.166" cy="436.382" r="4" fill="#0" id="circle68"/>
+	<circle cx="391.798" cy="451.22" r="4" fill="#0" id="circle69"/>
+	<circle cx="353.648" cy="459.694" r="4" fill="#0" id="circle70"/>
+	<circle cx="159.536" cy="519.374" r="4" fill="#0" id="circle71"/>
+	<circle cx="34.7219" cy="242.483" r="4" fill="#0" id="circle72"/>
+	<circle cx="22.0052" cy="206.463" r="4" fill="#0" id="circle73"/>
+	<circle cx="440.993" cy="100.167" r="4" fill="#0" id="circle74"/>
+	<circle cx="462.791" cy="86.7245" r="4" fill="#0" id="circle75"/>
+	<circle cx="436.302" cy="61.3005" r="4" fill="#0" id="circle76"/>
+	<circle cx="455.372" cy="41.165" r="4" fill="#0" id="circle77"/>
+	<circle cx="436.302" cy="29.5135" r="4" fill="#0" id="circle78"/>
+	<circle cx="442.655" cy="4.08011" r="4" fill="#0" id="circle79"/>
+	<circle cx="419.787" cy="4" r="4" fill="#0" id="circle80"/>
+	</g>
+</svg>

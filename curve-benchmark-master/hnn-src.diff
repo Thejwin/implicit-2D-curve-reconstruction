@@ -1,0 +1,53 @@
+diff --git a/src/Reconstruct2D.cpp b/src/Reconstruct2D.cpp
+index 50dffea..8ef7913 100644
+--- a/src/Reconstruct2D.cpp
++++ b/src/Reconstruct2D.cpp
+@@ -22,6 +22,9 @@
+ 
+ using namespace std;
+ 
++namespace hnn
++{
++
+ const int K_MAX = 15;
+ 
+ Reconstruct2D::Reconstruct2D(const vector<Point> &p_points, bool p_isClosed)
+@@ -234,3 +237,5 @@ vector<PointsEnum> Reconstruct2D::getPointClassification()
+ {
+ 	return pClasses;
+ }
++
++}
+diff --git a/src/Reconstruct2D.h b/src/Reconstruct2D.h
+index 1de61dd..00fcaec 100644
+--- a/src/Reconstruct2D.h
++++ b/src/Reconstruct2D.h
+@@ -23,6 +23,9 @@
+ 
+ #define PI 3.1415926
+ 
++namespace hnn
++{
++
+ #ifdef USE_CGAL
+ struct IPoint
+ {
+@@ -156,4 +159,6 @@ struct Node
+ 	vector<pair<NodePtr, int> > neighbors;
+ };
+ 
++}
++
+ #endif /* RECONSTRUCT2D_H_ */
+diff --git a/src/TestReconstruct2D.cpp b/src/TestReconstruct2D.cpp
+index b1b59ee..ddde498 100644
+--- a/src/TestReconstruct2D.cpp
++++ b/src/TestReconstruct2D.cpp
+@@ -28,6 +28,7 @@
+ #include "Reconstruct2D.h"
+ 
+ using namespace std;
++using namespace hnn;
+ 
+ /*
+  * read a pts-file (x, y)

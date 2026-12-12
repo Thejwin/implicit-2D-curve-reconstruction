@@ -1,0 +1,7 @@
+# Each entry = overrides applied on top of configs/ogdgn.yaml (used by scripts/run_ablations.sh)
+no_field:      {model.use_field: false}
+no_grid:       {model.use_grid: false}
+no_grid_field: {model.use_grid: false, model.use_field: false}   # purely local GNN
+no_classical:  {model.use_classical: false}
+no_mp:         {model.mp_layers: 0}                              # per-edge MLP, no message passing
+no_offset:     {model.use_offset: false}

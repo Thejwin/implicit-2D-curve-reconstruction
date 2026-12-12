@@ -1,0 +1,61 @@
+diff -ur ../connect2d-base/Connect2D.cpp ./Connect2D.cpp
+--- ../connect2d-base/Connect2D.cpp	2011-05-17 22:17:47.000000000 +0200
++++ ./Connect2D.cpp	2020-06-03 18:22:35.863823773 +0200
+@@ -9,6 +9,9 @@
+ 
+ #include "Connect2D.h"
+ 
++namespace connect2d
++{
++
+ typedef CGAL::Exact_predicates_inexact_constructions_kernel K;
+ typedef CGAL::Triangulation_vertex_base_with_info_2<int, K> Vb;
+ typedef CGAL::Triangulation_face_base_with_info_2<NTriangle, K> Fb;
+@@ -779,3 +782,5 @@
+ {
+ 	return &_boundary;
+ }
++
++}
+diff -ur ../connect2d-base/Connect2D.h ./Connect2D.h
+--- ../connect2d-base/Connect2D.h	2011-05-17 22:17:47.000000000 +0200
++++ ./Connect2D.h	2020-06-03 18:22:35.863823773 +0200
+@@ -16,6 +16,9 @@
+ #include <CGAL/Delaunay_triangulation_2.h>
+ #include <CGAL/Triangulation_hierarchy_2.h>
+ 
++namespace connect2d
++{
++
+ struct NEdge;
+ 
+ class NTriangle
+@@ -123,4 +126,6 @@
+ 	vector<int> *getBoundary();
+ };
+ 
++}
++
+ #endif /* CONNECT2D_H_ */
+diff -ur ../connect2d-base/Makefile ./Makefile
+--- ../connect2d-base/Makefile	2015-05-28 10:04:14.000000000 +0200
++++ ./Makefile	2020-06-03 18:22:45.923835492 +0200
+@@ -1,6 +1,6 @@
+ CC=g++
+ CFLAGS=-c -Wall -Idisjointsets
+-LDFLAGS=-lCGAL -lgmp
++LDFLAGS=-lgmp
+ SOURCES=TestConnect2D.cpp Connect2D.cpp disjointsets/DisjointSets.cpp
+ OBJECTS=$(SOURCES:.cpp=.o)
+ EXECUTABLE=connect
+diff -ur ../connect2d-base/TestConnect2D.cpp ./TestConnect2D.cpp
+--- ../connect2d-base/TestConnect2D.cpp	2011-05-19 21:00:55.000000000 +0200
++++ ./TestConnect2D.cpp	2020-06-03 18:22:35.863823773 +0200
+@@ -11,6 +11,7 @@
+ #include "Connect2D.h"
+ 
+ using namespace std;
++using namespace connect2d;
+ 
+ // constants to control SVG output can be changed here:
+ #define SVG_PIXEL_DIM 1000	// x and y resolution on screen

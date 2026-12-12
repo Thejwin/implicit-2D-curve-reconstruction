@@ -1,0 +1,23 @@
+
+Source files for the new version of gathan.
+
+compute_pole_dir2d.C: Compute pole directions.
+conservative_crust2d.C: A (partial) implementation of conservative crust.
+crust2d.C: The crust algorithm.
+gathan_viewer.C: A viewing program for gathan.
+gathanG.C: The new "guaranteed" gathan.
+Makefile:  Makefile.  You need to modify the OpenGL/Mesa directory
+	and the Motif/Lesstif directory.
+motif_window.C: C++ classes for creating/modifying Motif widgets.
+motif_window.h: Header file for motif_window.C.
+nearest_recon2d: Nearest neighbor reconstruction algorithm.
+old_gathan.C: The original gathan algorithm.
+recon2d.h: Header file for all the reconstruction algorithms.
+triangle.c: Shewchuk' Delaunay triangulation program.
+triangle.h: Header file for triangle.c
+data: Directory of some gathan_viewer data files.
+
+
+Note that the reconstruction algorithms can be run without using
+gathan_viewer.C, the viewing program.
+

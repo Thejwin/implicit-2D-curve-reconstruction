@@ -1,0 +1,7 @@
+--- install.sh	2018-09-17 10:21:34.921866629 +0000
++++ install.sh-new	2018-09-17 10:26:56.285682863 +0000
+@@ -1,3 +1,3 @@
+ #!/bin/sh
+ 
+-sudo apt install freeglut3-dev libann-dev libgl1 libglu1 libpng++-dev libglew-dev
++sudo apt install -qqq --assume-yes freeglut3-dev libann-dev libgl1 libglu1 libpng++-dev libglew-dev

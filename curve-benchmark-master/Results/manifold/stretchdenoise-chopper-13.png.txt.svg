@@ -1,0 +1,705 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with CurveBenchmark -->
+<svg
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:cc="http://creativecommons.org/ns#"
+	xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+	xmlns:svg="http://www.w3.org/2000/svg"
+	xmlns="http://www.w3.org/2000/svg"
+	xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+	xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+	width="1000"
+	height="1000"
+	id="svg2"
+	version="1.1"
+	sodipodi:docname="manifold/stretchdenoise-chopper-13.png.txt">
+<defs
+	id="defs4" />
+<metadata
+	id="metadata7">
+	<rdf:RDF>
+		<cc:Work
+			rdf:about="">
+			<dc:format>image/svg+xml</dc:format>
+			<dc:type
+				rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+			<dc:title></dc:title>
+		</cc:Work>
+	</rdf:RDF>
+</metadata>
+<g
+	inkscape:label="Layer 1"
+	inkscape:groupmode="layer"
+	id="layer1">
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan 39.1926,412.181 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 39.1926,412.181 81.8381,279.04 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 81.8381,279.04 130.055,203.282 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 130.055,203.282 173.447,154.988 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 173.447,154.988 239.265,98.0551 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 239.265,98.0551 274.489,74.1051 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 274.489,74.1051 312.939,50.1466 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 312.939,50.1466 332.684,38.8169 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 332.684,38.8169 352.657,27.7339 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 352.657,27.7339 373.449,18.2881 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 373.449,18.2881 393.86,14.2058 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 393.86,14.2058 412.23,4 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 412.23,4 -nan,-nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M -nan,-nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M nan,nan nan,nan z" id="boundary" inkscape:connector-curvature="0" />
+	<circle cx="4" cy="928.642" r="4" fill="#0" id="circle0"/>
+	<circle cx="4" cy="949.053" r="4" fill="#0" id="circle1"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle2"/>
+	<circle cx="14.2058" cy="551.029" r="4" fill="#0" id="circle3"/>
+	<circle cx="14.2058" cy="571.44" r="4" fill="#0" id="circle4"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle5"/>
+	<circle cx="14.2058" cy="612.263" r="4" fill="#0" id="circle6"/>
+	<circle cx="14.2058" cy="632.675" r="4" fill="#0" id="circle7"/>
+	<circle cx="14.2058" cy="653.086" r="4" fill="#0" id="circle8"/>
+	<circle cx="14.2058" cy="673.498" r="4" fill="#0" id="circle9"/>
+	<circle cx="14.2058" cy="693.909" r="4" fill="#0" id="circle10"/>
+	<circle cx="14.2058" cy="714.321" r="4" fill="#0" id="circle11"/>
+	<circle cx="14.2058" cy="908.23" r="4" fill="#0" id="circle12"/>
+	<circle cx="14.2058" cy="967.424" r="4" fill="#0" id="circle13"/>
+	<circle cx="39.1926" cy="412.181" r="4" fill="#0" id="circle14"/>
+	<circle cx="24.4115" cy="428.56" r="4" fill="#0" id="circle15"/>
+	<circle cx="24.4115" cy="448.971" r="4" fill="#0" id="circle16"/>
+	<circle cx="24.4115" cy="469.383" r="4" fill="#0" id="circle17"/>
+	<circle cx="24.4115" cy="489.794" r="4" fill="#0" id="circle18"/>
+	<circle cx="24.4115" cy="510.206" r="4" fill="#0" id="circle19"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle20"/>
+	<circle cx="28.4938" cy="983.753" r="4" fill="#0" id="circle21"/>
+	<circle cx="30.535" cy="891.901" r="4" fill="#0" id="circle22"/>
+	<circle cx="34.6173" cy="367.325" r="4" fill="#0" id="circle23"/>
+	<circle cx="34.6173" cy="387.737" r="4" fill="#0" id="circle24"/>
+	<circle cx="34.6173" cy="751.062" r="4" fill="#0" id="circle25"/>
+	<circle cx="40.7407" cy="771.473" r="4" fill="#0" id="circle26"/>
+	<circle cx="44.823" cy="336.708" r="4" fill="#0" id="circle27"/>
+	<circle cx="48.9053" cy="881.695" r="4" fill="#0" id="circle28"/>
+	<circle cx="48.9053" cy="985.794" r="4" fill="#0" id="circle29"/>
+	<circle cx="55.0288" cy="316.296" r="4" fill="#0" id="circle30"/>
+	<circle cx="57.07" cy="785.761" r="4" fill="#0" id="circle31"/>
+	<circle cx="65.2346" cy="295.885" r="4" fill="#0" id="circle32"/>
+	<circle cx="67.2757" cy="871.49" r="4" fill="#0" id="circle33"/>
+	<circle cx="69.3169" cy="985.794" r="4" fill="#0" id="circle34"/>
+	<circle cx="81.8381" cy="279.04" r="4" fill="#0" id="circle35"/>
+	<circle cx="75.4403" cy="795.967" r="4" fill="#0" id="circle36"/>
+	<circle cx="85.6461" cy="255.062" r="4" fill="#0" id="circle37"/>
+	<circle cx="87.6872" cy="877.613" r="4" fill="#0" id="circle38"/>
+	<circle cx="89.7284" cy="985.794" r="4" fill="#0" id="circle39"/>
+	<circle cx="95.8519" cy="802.091" r="4" fill="#0" id="circle40"/>
+	<circle cx="101.975" cy="238.733" r="4" fill="#0" id="circle41"/>
+	<circle cx="106.058" cy="887.819" r="4" fill="#0" id="circle42"/>
+	<circle cx="110.14" cy="985.794" r="4" fill="#0" id="circle43"/>
+	<circle cx="112.181" cy="218.321" r="4" fill="#0" id="circle44"/>
+	<circle cx="116.263" cy="802.091" r="4" fill="#0" id="circle45"/>
+	<circle cx="122.387" cy="902.107" r="4" fill="#0" id="circle46"/>
+	<circle cx="130.055" cy="203.282" r="4" fill="#0" id="circle47"/>
+	<circle cx="130.551" cy="991.918" r="4" fill="#0" id="circle48"/>
+	<circle cx="136.675" cy="802.091" r="4" fill="#0" id="circle49"/>
+	<circle cx="136.675" cy="918.436" r="4" fill="#0" id="circle50"/>
+	<circle cx="144.84" cy="187.704" r="4" fill="#0" id="circle51"/>
+	<circle cx="150.963" cy="996" r="4" fill="#0" id="circle52"/>
+	<circle cx="153.004" cy="932.724" r="4" fill="#0" id="circle53"/>
+	<circle cx="157.086" cy="802.091" r="4" fill="#0" id="circle54"/>
+	<circle cx="159.128" cy="171.374" r="4" fill="#0" id="circle55"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle56"/>
+	<circle cx="171.374" cy="996" r="4" fill="#0" id="circle57"/>
+	<circle cx="173.447" cy="154.988" r="4" fill="#0" id="circle58"/>
+	<circle cx="177.498" cy="802.091" r="4" fill="#0" id="circle59"/>
+	<circle cx="187.704" cy="957.218" r="4" fill="#0" id="circle60"/>
+	<circle cx="191.786" cy="996" r="4" fill="#0" id="circle61"/>
+	<circle cx="193.827" cy="146.881" r="4" fill="#0" id="circle62"/>
+	<circle cx="197.909" cy="802.091" r="4" fill="#0" id="circle63"/>
+	<circle cx="199.951" cy="973.547" r="4" fill="#0" id="circle64"/>
+	<circle cx="210.156" cy="130.551" r="4" fill="#0" id="circle65"/>
+	<circle cx="212.198" cy="996" r="4" fill="#0" id="circle66"/>
+	<circle cx="218.321" cy="802.091" r="4" fill="#0" id="circle67"/>
+	<circle cx="226.486" cy="116.263" r="4" fill="#0" id="circle68"/>
+	<circle cx="228.527" cy="983.753" r="4" fill="#0" id="circle69"/>
+	<circle cx="238.733" cy="802.091" r="4" fill="#0" id="circle70"/>
+	<circle cx="239.265" cy="98.0551" r="4" fill="#0" id="circle71"/>
+	<circle cx="244.856" cy="996" r="4" fill="#0" id="circle72"/>
+	<circle cx="257.103" cy="85.6461" r="4" fill="#0" id="circle73"/>
+	<circle cx="259.144" cy="802.091" r="4" fill="#0" id="circle74"/>
+	<circle cx="261.185" cy="983.753" r="4" fill="#0" id="circle75"/>
+	<circle cx="274.489" cy="74.1051" r="4" fill="#0" id="circle76"/>
+	<circle cx="277.514" cy="996" r="4" fill="#0" id="circle77"/>
+	<circle cx="279.556" cy="802.091" r="4" fill="#0" id="circle78"/>
+	<circle cx="279.556" cy="959.259" r="4" fill="#0" id="circle79"/>
+	<circle cx="291.802" cy="59.1111" r="4" fill="#0" id="circle80"/>
+	<circle cx="297.926" cy="996" r="4" fill="#0" id="circle81"/>
+	<circle cx="299.967" cy="802.091" r="4" fill="#0" id="circle82"/>
+	<circle cx="299.967" cy="949.053" r="4" fill="#0" id="circle83"/>
+	<circle cx="312.939" cy="50.1466" r="4" fill="#0" id="circle84"/>
+	<circle cx="318.337" cy="996" r="4" fill="#0" id="circle85"/>
+	<circle cx="320.379" cy="802.091" r="4" fill="#0" id="circle86"/>
+	<circle cx="320.379" cy="938.848" r="4" fill="#0" id="circle87"/>
+	<circle cx="332.684" cy="38.8169" r="4" fill="#0" id="circle88"/>
+	<circle cx="338.749" cy="996" r="4" fill="#0" id="circle89"/>
+	<circle cx="340.79" cy="802.091" r="4" fill="#0" id="circle90"/>
+	<circle cx="340.79" cy="932.724" r="4" fill="#0" id="circle91"/>
+	<circle cx="352.657" cy="27.7339" r="4" fill="#0" id="circle92"/>
+	<circle cx="359.16" cy="922.519" r="4" fill="#0" id="circle93"/>
+	<circle cx="359.16" cy="996" r="4" fill="#0" id="circle94"/>
+	<circle cx="361.202" cy="802.091" r="4" fill="#0" id="circle95"/>
+	<circle cx="373.449" cy="18.2881" r="4" fill="#0" id="circle96"/>
+	<circle cx="379.572" cy="922.519" r="4" fill="#0" id="circle97"/>
+	<circle cx="379.572" cy="996" r="4" fill="#0" id="circle98"/>
+	<circle cx="381.613" cy="802.091" r="4" fill="#0" id="circle99"/>
+	<circle cx="393.86" cy="14.2058" r="4" fill="#0" id="circle100"/>
+	<circle cx="399.984" cy="922.519" r="4" fill="#0" id="circle101"/>
+	<circle cx="399.984" cy="996" r="4" fill="#0" id="circle102"/>
+	<circle cx="402.025" cy="802.091" r="4" fill="#0" id="circle103"/>
+	<circle cx="412.23" cy="4" r="4" fill="#0" id="circle104"/>
+	<circle cx="420.395" cy="922.519" r="4" fill="#0" id="circle105"/>
+	<circle cx="420.395" cy="996" r="4" fill="#0" id="circle106"/>
+	<circle cx="422.436" cy="802.091" r="4" fill="#0" id="circle107"/>
+	<circle cx="-nan" cy="-nan" r="4" fill="#0" id="circle108"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle109"/>
+	<circle cx="440.807" cy="996" r="4" fill="#0" id="circle110"/>
+	<circle cx="442.848" cy="802.091" r="4" fill="#0" id="circle111"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle112"/>
+	<circle cx="459.177" cy="912.313" r="4" fill="#0" id="circle113"/>
+	<circle cx="461.218" cy="996" r="4" fill="#0" id="circle114"/>
+	<circle cx="463.259" cy="802.091" r="4" fill="#0" id="circle115"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle116"/>
+	<circle cx="473.465" cy="820.461" r="4" fill="#0" id="circle117"/>
+	<circle cx="473.465" cy="840.872" r="4" fill="#0" id="circle118"/>
+	<circle cx="473.465" cy="861.284" r="4" fill="#0" id="circle119"/>
+	<circle cx="473.465" cy="881.695" r="4" fill="#0" id="circle120"/>
+	<circle cx="481.63" cy="996" r="4" fill="#0" id="circle121"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle122"/>
+	<circle cx="502.041" cy="996" r="4" fill="#0" id="circle123"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle124"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle125"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle126"/>
+	<circle cx="542.864" cy="996" r="4" fill="#0" id="circle127"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle128"/>
+	<circle cx="563.276" cy="996" r="4" fill="#0" id="circle129"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle130"/>
+	<circle cx="583.687" cy="996" r="4" fill="#0" id="circle131"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle132"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle133"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle134"/>
+	<circle cx="624.51" cy="996" r="4" fill="#0" id="circle135"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle136"/>
+	<circle cx="644.922" cy="996" r="4" fill="#0" id="circle137"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle138"/>
+	<circle cx="665.333" cy="996" r="4" fill="#0" id="circle139"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle140"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle141"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle142"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle143"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle144"/>
+	<circle cx="706.156" cy="996" r="4" fill="#0" id="circle145"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle146"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle147"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle148"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle149"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle150"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle151"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle152"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle153"/>
+	<circle cx="746.979" cy="996" r="4" fill="#0" id="circle154"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle155"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle156"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle157"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle158"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle159"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle160"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle161"/>
+	<circle cx="785.761" cy="985.794" r="4" fill="#0" id="circle162"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle163"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle164"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle165"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle166"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle167"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle168"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle169"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle170"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle171"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle172"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle173"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle174"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle175"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle176"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle177"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle178"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle179"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle180"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle181"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle182"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle183"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle184"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle185"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle186"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle187"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle188"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle189"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle190"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle191"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle192"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle193"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle194"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle195"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle196"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle197"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle198"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle199"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle200"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle201"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle202"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle203"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle204"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle205"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle206"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle207"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle208"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle209"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle210"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle211"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle212"/>
+	<circle cx="975.588" cy="853.119" r="4" fill="#0" id="circle213"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle214"/>
+	<circle cx="975.588" cy="893.942" r="4" fill="#0" id="circle215"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle216"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle217"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle218"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle219"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle220"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle221"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle222"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle223"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle224"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle225"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle226"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle227"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle228"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle229"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle230"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle231"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle232"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle233"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle234"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle235"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle236"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle237"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle238"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle239"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle240"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle241"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle242"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle243"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle244"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle245"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle246"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle247"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle248"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle249"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle250"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle251"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle252"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle253"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle254"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle255"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle256"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle257"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle258"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle259"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle260"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle261"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle262"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle263"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle264"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle265"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle266"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle267"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle268"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle269"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle270"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle271"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle272"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle273"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle274"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle275"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle276"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle277"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle278"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle279"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle280"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle281"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle282"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle283"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle284"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle285"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle286"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle287"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle288"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle289"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle290"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle291"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle292"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle293"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle294"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle295"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle296"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle297"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle298"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle299"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle300"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle301"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle302"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle303"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle304"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle305"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle306"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle307"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle308"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle309"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle310"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle311"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle312"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle313"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle314"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle315"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle316"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle317"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle318"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle319"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle320"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle321"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle322"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle323"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle324"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle325"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle326"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle327"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle328"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle329"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle330"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle331"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle332"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle333"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle334"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle335"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle336"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle337"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle338"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle339"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle340"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle341"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle342"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle343"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle344"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle345"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle346"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle347"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle348"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle349"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle350"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle351"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle352"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle353"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle354"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle355"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle356"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle357"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle358"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle359"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle360"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle361"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle362"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle363"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle364"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle365"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle366"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle367"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle368"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle369"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle370"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle371"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle372"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle373"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle374"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle375"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle376"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle377"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle378"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle379"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle380"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle381"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle382"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle383"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle384"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle385"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle386"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle387"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle388"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle389"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle390"/>
+	<circle cx="nan" cy="nan" r="4" fill="#0" id="circle391"/>
+	</g>
+</svg>

@@ -1,0 +1,27 @@
+# Baseline: convolutional occupancy network (the original notebook model)
+name: occnet
+model:
+  model: occnet
+  grid: 64
+  c_pt: 64
+  c_feat: 32
+  hidden: 128
+  fourier: 6
+data:
+  n_min: 40
+  n_max: 900
+  p_clean: 0.35
+  sigma_max: 0.02
+  p_no_outlier: 0.6
+  outlier_max: 0.10
+  p_nonuniform: 0.3
+  p_two: 0.25
+  p_hole: 0.15
+train:
+  train_size: 4000
+  val_size: 400
+  epochs: 40
+  batch_size: 16
+  lr: 1.0e-3
+  weight_decay: 1.0e-4
+  loss_weights: {occ: 1.0}

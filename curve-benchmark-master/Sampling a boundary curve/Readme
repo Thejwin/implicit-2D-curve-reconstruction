@@ -1,0 +1,14 @@
+The code is written in Processing 3, which is an open-source software and can be installed from "https://processing.org/download/"
+Processing is easy to use and a simple tool which is compatible with compatible with Mac, Windows and Ubuntu
+
+How to run:
+
+1. Open Processing IDE
+2. Create a new project (File->New) or download the PDE file
+3. Copy the code (if you created a new project) to the interface and click run
+
+The program will create two directories: 
+1. SampledFigure --> figure showing the result after sampling (the visibility of the points can be edited by adjusting last two values in "pim1.ellipse(j,k,20,20)"
+2. TextFiles  --> A set of "x y" coordinates of sampled points
+
+Please edit variables named as "path" and "r" in the code to edit the "name of directory in which the input images are kept" and "sampling density" respectively.

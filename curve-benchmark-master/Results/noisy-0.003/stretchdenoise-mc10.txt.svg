@@ -1,0 +1,619 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with CurveBenchmark -->
+<svg
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:cc="http://creativecommons.org/ns#"
+	xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+	xmlns:svg="http://www.w3.org/2000/svg"
+	xmlns="http://www.w3.org/2000/svg"
+	xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+	xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+	width="1000"
+	height="1000"
+	id="svg2"
+	version="1.1"
+	sodipodi:docname="noisy-0.003/stretchdenoise-mc10.txt">
+<defs
+	id="defs4" />
+<metadata
+	id="metadata7">
+	<rdf:RDF>
+		<cc:Work
+			rdf:about="">
+			<dc:format>image/svg+xml</dc:format>
+			<dc:type
+				rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+			<dc:title></dc:title>
+		</cc:Work>
+	</rdf:RDF>
+</metadata>
+<g
+	inkscape:label="Layer 1"
+	inkscape:groupmode="layer"
+	id="layer1">
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 10.1916,674.057 38.9822,671.16 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 10.1916,674.057 11.6488,649.902 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 38.9822,671.16 62.5733,675.47 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 62.5733,675.47 93.8094,671.377 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 93.8094,671.377 125.187,672.908 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 125.187,672.908 156.008,672.378 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 156.008,672.378 190.361,673.2 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 190.361,673.2 217.104,669.023 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 217.104,669.023 247.764,670.444 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 247.764,670.444 279.698,673.826 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 279.698,673.826 306.403,676.434 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 306.403,676.434 328.758,672.409 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 328.758,672.409 350.551,676.589 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 350.551,676.589 376.549,678.696 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 376.549,678.696 389.646,677.809 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 389.646,677.809 420.892,679.793 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 420.892,679.793 431.136,677.343 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 431.136,677.343 429.961,655.89 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 11.6488,649.902 12.6835,628.617 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 12.6835,628.617 14.1202,612.001 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 14.1202,612.001 11.1549,592.659 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 11.1549,592.659 12.0559,569.851 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 12.0559,569.851 11.4472,554.386 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 11.4472,554.386 4,529.73 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 4,529.73 14.4362,513.961 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 14.4362,513.961 26.6397,517.576 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 26.6397,517.576 48.3902,516.017 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 48.3902,516.017 66.5975,515.696 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 66.5975,515.696 91.8864,518.059 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 91.8864,518.059 108.411,517.741 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 108.411,517.741 129.341,512.518 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 129.341,512.518 149.084,513.378 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 149.084,513.378 179.455,515.606 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 179.455,515.606 201.899,512.731 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 201.899,512.731 222.844,513.404 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 222.844,513.404 243.351,519.203 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 243.351,519.203 265.96,512.796 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 265.96,512.796 283.059,514.304 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 283.059,514.304 308.348,515.468 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 308.348,515.468 327.725,516.949 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 327.725,516.949 346.733,518.292 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 346.733,518.292 366.577,513.168 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 366.577,513.168 384.425,517.111 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 384.425,517.111 405.51,514.355 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 405.51,514.355 425.278,515.847 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 425.278,515.847 428.716,530.939 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 429.961,655.89 432.111,634.597 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 432.111,634.597 431.096,613.484 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 431.096,613.484 431.383,594.917 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 431.383,594.917 430.628,572.292 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 430.628,572.292 432.069,555.354 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 432.069,555.354 428.716,530.939 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 13.8752,430.585 34.8373,437.301 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 13.8752,430.585 10.7485,410.305 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 430.933,435.103 416.319,436.355 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 430.933,435.103 437.619,416.094 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 429.798,277.494 431.725,294.093 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 429.798,277.494 405.921,271.491 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 188.625,277.304 206.456,276.545 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 188.625,277.304 192.087,255.61 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 189.771,186.285 192.729,201.888 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 189.771,186.285 202.478,178.679 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 432.903,184.634 414.364,182.07 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 432.903,184.634 437.251,154.596 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 428.961,35.2533 402.949,35.8029 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 428.961,35.2533 433.404,51.0952 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 13.7174,33.0198 7.2808,65.3035 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 13.7174,33.0198 35.0719,32.4491 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 34.8373,437.301 60.4033,432.742 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 60.4033,432.742 83.9803,431.487 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 83.9803,431.487 113.233,436.743 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 113.233,436.743 135.987,435.558 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 135.987,435.558 163.776,433.957 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 163.776,433.957 182.332,436.451 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 182.332,436.451 208.661,432.945 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 208.661,432.945 230.787,432.505 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 230.787,432.505 251.153,434.143 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 251.153,434.143 272.44,433.959 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 272.44,433.959 289.371,437.039 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 289.371,437.039 309.124,439.062 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 309.124,439.062 326.591,432.942 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 326.591,432.942 350.829,429.964 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 350.829,429.964 374.176,431.457 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 374.176,431.457 400.032,435.947 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 400.032,435.947 416.319,436.355 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 437.619,416.094 434.805,389.74 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 434.805,389.74 435.291,364.397 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 435.291,364.397 437.748,341.598 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 437.748,341.598 429.644,314.17 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 429.644,314.17 431.725,294.093 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 206.456,276.545 230.594,277.704 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 230.594,277.704 262.623,271.59 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 262.623,271.59 281.609,274.347 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 281.609,274.347 305.348,271.538 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 305.348,271.538 320.602,269.752 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 320.602,269.752 350.386,271.672 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 350.386,271.672 362.995,273.681 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 362.995,273.681 382.863,274.927 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 382.863,274.927 405.921,271.491 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 192.087,255.61 188.837,237.08 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 188.837,237.08 188.899,219.515 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 188.899,219.515 192.729,201.888 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 202.478,178.679 221.542,180.647 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 221.542,180.647 238.843,183.854 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 238.843,183.854 261.322,182.131 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 261.322,182.131 279.795,185.626 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 279.795,185.626 300.182,180.654 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 300.182,180.654 313.034,186.066 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 313.034,186.066 335.397,184.837 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 335.397,184.837 353.604,184.973 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 353.604,184.973 369.866,184.342 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 369.866,184.342 391.892,184.956 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 391.892,184.956 414.364,182.07 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 10.7485,410.305 7.39549,386.069 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 7.39549,386.069 10.3433,365.903 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 10.3433,365.903 7.18669,347.079 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 7.18669,347.079 7.67722,322.993 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 7.67722,322.993 4.27906,302.076 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 4.27906,302.076 8.6484,281.162 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 8.6484,281.162 7.94292,267.878 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 7.94292,267.878 8.58666,236.505 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 8.58666,236.505 6.36758,215.903 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 6.36758,215.903 6.21119,193.469 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 6.21119,193.469 6.31187,171.525 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 6.31187,171.525 4.65783,151.761 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 4.65783,151.761 6.59679,129.557 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 6.59679,129.557 8.09049,105.495 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 8.09049,105.495 4.93201,85.272 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 4.93201,85.272 7.2808,65.3035 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 35.0719,32.4491 57.4221,34.5964 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 57.4221,34.5964 77.9947,36.7933 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 77.9947,36.7933 97.3414,33.3254 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 97.3414,33.3254 117.329,36.3977 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 117.329,36.3977 136.259,37.6167 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 136.259,37.6167 164.018,34.5215 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 164.018,34.5215 186.762,40.1534 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 186.762,40.1534 215.406,38.2283 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 215.406,38.2283 235.286,36.5638 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 235.286,36.5638 256.573,37.4614 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 256.573,37.4614 277.722,34.8838 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 277.722,34.8838 301.572,38.1731 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 301.572,38.1731 316.219,39.5111 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 316.219,39.5111 339.281,38.4448 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 339.281,38.4448 363.227,38.9803 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 363.227,38.9803 377.043,35.5131 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 377.043,35.5131 402.949,35.8029 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 437.251,154.596 431.492,132.027 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 431.492,132.027 427.473,111.653 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 427.473,111.653 429.346,97.4234 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 429.346,97.4234 429.837,74.3038 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 429.837,74.3038 433.404,51.0952 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 778.646,430.636 781.851,408.883 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 778.646,430.636 797.222,434.023 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 986.744,434.066 989.819,413.124 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 986.744,434.066 977.051,442.039 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 786.594,278.835 777.87,303.983 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 786.594,278.835 807.126,276.628 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 781.851,408.883 782.909,393.539 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 782.909,393.539 785.177,367.491 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 785.177,367.491 779.955,350.765 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 779.955,350.765 779.559,325.002 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 779.559,325.002 777.87,303.983 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 807.126,276.628 828.048,274.772 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 828.048,274.772 852.57,270.472 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 852.57,270.472 870.582,268.946 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 870.582,268.946 850.831,163.229 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 989.819,413.124 995.688,393.819 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 995.688,393.819 996,369.047 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 996,369.047 990.291,354.853 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 990.291,354.853 991.813,338.207 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 991.813,338.207 991.123,314.084 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 991.123,314.084 988.587,275.296 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 797.222,434.023 816.515,439.657 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 816.515,439.657 830.445,435.001 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 830.445,435.001 848.552,438.004 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 848.552,438.004 863.749,436.434 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 863.749,436.434 879.854,437.953 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 879.854,437.953 900.835,438.445 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 900.835,438.445 916.702,436.198 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 916.702,436.198 936.799,440.937 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 936.799,440.937 956.78,441.1 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 956.78,441.1 977.051,442.039 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 985.985,672.619 989.264,653.649 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 985.985,672.619 967.071,680.053 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 988.213,517.375 993.316,537.991 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 988.213,517.375 964.966,519.559 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 989.264,653.649 993.841,634.96 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 993.841,634.96 988.395,613.747 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 988.395,613.747 993.969,597.367 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 993.969,597.367 989.267,583.325 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 989.267,583.325 993.479,561.894 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 993.479,561.894 993.316,537.991 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 754.854,505.642 787.394,511.364 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 754.854,505.642 734.354,491.198 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 787.394,511.364 811.568,512.587 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 811.568,512.587 840.849,518.889 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 840.849,518.889 866.9,519.122 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 866.9,519.122 891.981,520.842 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 891.981,520.842 917.668,522.049 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 917.668,522.049 941.69,516.973 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 941.69,516.973 964.966,519.559 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 734.354,491.198 713.644,476.499 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 713.644,476.499 698.351,455.468 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 698.351,455.468 684.044,438.787 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 684.044,438.787 668.878,416.345 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 668.878,416.345 664.313,394.01 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 664.313,394.01 660.544,371.608 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 660.544,371.608 662.629,344.162 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 662.629,344.162 662.722,325.264 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 662.722,325.264 665.618,307.636 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 665.618,307.636 677.536,280.37 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 677.536,280.37 681.339,263.183 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 681.339,263.183 692.655,249.54 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 692.655,249.54 702.478,231.246 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 702.478,231.246 714.723,216.606 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 714.723,216.606 726.663,200.801 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 726.663,200.801 745.038,188.897 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 745.038,188.897 762.271,179.63 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 762.271,179.63 782.233,170.945 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 782.233,170.945 801.996,168.734 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 801.996,168.734 825.058,164.581 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 825.058,164.581 850.831,163.229 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 973.696,194.06 974.82,172.421 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 973.696,194.06 988.587,275.296 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 974.82,172.421 973.744,132.195 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 973.744,132.195 975.676,108.149 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 975.676,108.149 976.075,85.4063 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 976.075,85.4063 971.1,67.7104 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 971.1,67.7104 956.181,53.2552 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 518.105,211.092 527.531,187.32 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 518.105,211.092 505.699,234.447 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 527.531,187.32 536.626,158.522 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 536.626,158.522 556.807,142.88 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 556.807,142.88 566.215,119.663 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 566.215,119.663 580.507,104.375 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 580.507,104.375 596.905,91.0964 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 596.905,91.0964 617.619,74.6242 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 617.619,74.6242 632.143,57.9039 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 632.143,57.9039 652.246,47.195 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 652.246,47.195 676.552,34.4624 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 676.552,34.4624 697.657,27.8614 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 697.657,27.8614 723.104,16.0622 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 723.104,16.0622 746.093,8.36323 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 746.093,8.36323 764.447,5.73355 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 764.447,5.73355 785.501,7.18181 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 785.501,7.18181 805.528,6.69497 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 805.528,6.69497 827.07,4.30002 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 827.07,4.30002 854.001,4 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 854.001,4 872.642,16.5606 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 872.642,16.5606 895.017,21.1101 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 895.017,21.1101 916.07,31.4992 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 916.07,31.4992 935.724,40.2751 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 935.724,40.2751 956.181,53.2552 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 505.699,234.447 493.042,252.653 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 493.042,252.653 484.744,285.059 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 484.744,285.059 481.604,311.241 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 481.604,311.241 478.988,339.383 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 478.988,339.383 479.408,370.052 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 479.408,370.052 484.276,399.265 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 484.276,399.265 485.981,421.581 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 485.981,421.581 491.485,446.118 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 491.485,446.118 508.272,469.522 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 508.272,469.522 515.735,494.628 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 515.735,494.628 525.163,516.725 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 525.163,516.725 545.785,535.593 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 545.785,535.593 567.396,560.387 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 567.396,560.387 582.137,579.786 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 582.137,579.786 600.56,596.904 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 600.56,596.904 617.206,614.282 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 617.206,614.282 639.074,628.526 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 639.074,628.526 657.894,634.907 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 657.894,634.907 680.255,651.846 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 680.255,651.846 699.296,657.118 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 699.296,657.118 724.234,667.573 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 724.234,667.573 748.399,670.257 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 748.399,670.257 774.719,674.858 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 774.719,674.858 800.093,674.651 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 800.093,674.651 826.074,675.235 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 826.074,675.235 849.682,677.833 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 849.682,677.833 875.68,679.487 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 875.68,679.487 897.145,683.784 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 897.145,683.784 913.828,681.285 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 913.828,681.285 940.102,677.684 z" id="boundary" inkscape:connector-curvature="0" />
+	<path style="fill:none;stroke:red;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 940.102,677.684 967.071,680.053 z" id="boundary" inkscape:connector-curvature="0" />
+	<circle cx="10.1916" cy="674.057" r="4" fill="#0" id="circle0"/>
+	<circle cx="38.9822" cy="671.16" r="4" fill="#0" id="circle1"/>
+	<circle cx="62.5733" cy="675.47" r="4" fill="#0" id="circle2"/>
+	<circle cx="93.8094" cy="671.377" r="4" fill="#0" id="circle3"/>
+	<circle cx="125.187" cy="672.908" r="4" fill="#0" id="circle4"/>
+	<circle cx="156.008" cy="672.378" r="4" fill="#0" id="circle5"/>
+	<circle cx="190.361" cy="673.2" r="4" fill="#0" id="circle6"/>
+	<circle cx="217.104" cy="669.023" r="4" fill="#0" id="circle7"/>
+	<circle cx="247.764" cy="670.444" r="4" fill="#0" id="circle8"/>
+	<circle cx="279.698" cy="673.826" r="4" fill="#0" id="circle9"/>
+	<circle cx="306.403" cy="676.434" r="4" fill="#0" id="circle10"/>
+	<circle cx="328.758" cy="672.409" r="4" fill="#0" id="circle11"/>
+	<circle cx="350.551" cy="676.589" r="4" fill="#0" id="circle12"/>
+	<circle cx="376.549" cy="678.696" r="4" fill="#0" id="circle13"/>
+	<circle cx="389.646" cy="677.809" r="4" fill="#0" id="circle14"/>
+	<circle cx="420.892" cy="679.793" r="4" fill="#0" id="circle15"/>
+	<circle cx="431.136" cy="677.343" r="4" fill="#0" id="circle16"/>
+	<circle cx="11.6488" cy="649.902" r="4" fill="#0" id="circle17"/>
+	<circle cx="12.6835" cy="628.617" r="4" fill="#0" id="circle18"/>
+	<circle cx="14.1202" cy="612.001" r="4" fill="#0" id="circle19"/>
+	<circle cx="11.1549" cy="592.659" r="4" fill="#0" id="circle20"/>
+	<circle cx="12.0559" cy="569.851" r="4" fill="#0" id="circle21"/>
+	<circle cx="11.4472" cy="554.386" r="4" fill="#0" id="circle22"/>
+	<circle cx="4" cy="529.73" r="4" fill="#0" id="circle23"/>
+	<circle cx="14.4362" cy="513.961" r="4" fill="#0" id="circle24"/>
+	<circle cx="26.6397" cy="517.576" r="4" fill="#0" id="circle25"/>
+	<circle cx="48.3902" cy="516.017" r="4" fill="#0" id="circle26"/>
+	<circle cx="66.5975" cy="515.696" r="4" fill="#0" id="circle27"/>
+	<circle cx="91.8864" cy="518.059" r="4" fill="#0" id="circle28"/>
+	<circle cx="108.411" cy="517.741" r="4" fill="#0" id="circle29"/>
+	<circle cx="129.341" cy="512.518" r="4" fill="#0" id="circle30"/>
+	<circle cx="149.084" cy="513.378" r="4" fill="#0" id="circle31"/>
+	<circle cx="179.455" cy="515.606" r="4" fill="#0" id="circle32"/>
+	<circle cx="201.899" cy="512.731" r="4" fill="#0" id="circle33"/>
+	<circle cx="222.844" cy="513.404" r="4" fill="#0" id="circle34"/>
+	<circle cx="243.351" cy="519.203" r="4" fill="#0" id="circle35"/>
+	<circle cx="265.96" cy="512.796" r="4" fill="#0" id="circle36"/>
+	<circle cx="283.059" cy="514.304" r="4" fill="#0" id="circle37"/>
+	<circle cx="308.348" cy="515.468" r="4" fill="#0" id="circle38"/>
+	<circle cx="327.725" cy="516.949" r="4" fill="#0" id="circle39"/>
+	<circle cx="346.733" cy="518.292" r="4" fill="#0" id="circle40"/>
+	<circle cx="366.577" cy="513.168" r="4" fill="#0" id="circle41"/>
+	<circle cx="384.425" cy="517.111" r="4" fill="#0" id="circle42"/>
+	<circle cx="405.51" cy="514.355" r="4" fill="#0" id="circle43"/>
+	<circle cx="425.278" cy="515.847" r="4" fill="#0" id="circle44"/>
+	<circle cx="429.961" cy="655.89" r="4" fill="#0" id="circle45"/>
+	<circle cx="432.111" cy="634.597" r="4" fill="#0" id="circle46"/>
+	<circle cx="431.096" cy="613.484" r="4" fill="#0" id="circle47"/>
+	<circle cx="431.383" cy="594.917" r="4" fill="#0" id="circle48"/>
+	<circle cx="430.628" cy="572.292" r="4" fill="#0" id="circle49"/>
+	<circle cx="432.069" cy="555.354" r="4" fill="#0" id="circle50"/>
+	<circle cx="428.716" cy="530.939" r="4" fill="#0" id="circle51"/>
+	<circle cx="13.8752" cy="430.585" r="4" fill="#0" id="circle52"/>
+	<circle cx="430.933" cy="435.103" r="4" fill="#0" id="circle53"/>
+	<circle cx="429.798" cy="277.494" r="4" fill="#0" id="circle54"/>
+	<circle cx="188.625" cy="277.304" r="4" fill="#0" id="circle55"/>
+	<circle cx="189.771" cy="186.285" r="4" fill="#0" id="circle56"/>
+	<circle cx="432.903" cy="184.634" r="4" fill="#0" id="circle57"/>
+	<circle cx="428.961" cy="35.2533" r="4" fill="#0" id="circle58"/>
+	<circle cx="13.7174" cy="33.0198" r="4" fill="#0" id="circle59"/>
+	<circle cx="34.8373" cy="437.301" r="4" fill="#0" id="circle60"/>
+	<circle cx="60.4033" cy="432.742" r="4" fill="#0" id="circle61"/>
+	<circle cx="83.9803" cy="431.487" r="4" fill="#0" id="circle62"/>
+	<circle cx="113.233" cy="436.743" r="4" fill="#0" id="circle63"/>
+	<circle cx="135.987" cy="435.558" r="4" fill="#0" id="circle64"/>
+	<circle cx="163.776" cy="433.957" r="4" fill="#0" id="circle65"/>
+	<circle cx="182.332" cy="436.451" r="4" fill="#0" id="circle66"/>
+	<circle cx="208.661" cy="432.945" r="4" fill="#0" id="circle67"/>
+	<circle cx="230.787" cy="432.505" r="4" fill="#0" id="circle68"/>
+	<circle cx="251.153" cy="434.143" r="4" fill="#0" id="circle69"/>
+	<circle cx="272.44" cy="433.959" r="4" fill="#0" id="circle70"/>
+	<circle cx="289.371" cy="437.039" r="4" fill="#0" id="circle71"/>
+	<circle cx="309.124" cy="439.062" r="4" fill="#0" id="circle72"/>
+	<circle cx="326.591" cy="432.942" r="4" fill="#0" id="circle73"/>
+	<circle cx="350.829" cy="429.964" r="4" fill="#0" id="circle74"/>
+	<circle cx="374.176" cy="431.457" r="4" fill="#0" id="circle75"/>
+	<circle cx="400.032" cy="435.947" r="4" fill="#0" id="circle76"/>
+	<circle cx="416.319" cy="436.355" r="4" fill="#0" id="circle77"/>
+	<circle cx="437.619" cy="416.094" r="4" fill="#0" id="circle78"/>
+	<circle cx="434.805" cy="389.74" r="4" fill="#0" id="circle79"/>
+	<circle cx="435.291" cy="364.397" r="4" fill="#0" id="circle80"/>
+	<circle cx="437.748" cy="341.598" r="4" fill="#0" id="circle81"/>
+	<circle cx="429.644" cy="314.17" r="4" fill="#0" id="circle82"/>
+	<circle cx="431.725" cy="294.093" r="4" fill="#0" id="circle83"/>
+	<circle cx="206.456" cy="276.545" r="4" fill="#0" id="circle84"/>
+	<circle cx="230.594" cy="277.704" r="4" fill="#0" id="circle85"/>
+	<circle cx="262.623" cy="271.59" r="4" fill="#0" id="circle86"/>
+	<circle cx="281.609" cy="274.347" r="4" fill="#0" id="circle87"/>
+	<circle cx="305.348" cy="271.538" r="4" fill="#0" id="circle88"/>
+	<circle cx="320.602" cy="269.752" r="4" fill="#0" id="circle89"/>
+	<circle cx="350.386" cy="271.672" r="4" fill="#0" id="circle90"/>
+	<circle cx="362.995" cy="273.681" r="4" fill="#0" id="circle91"/>
+	<circle cx="382.863" cy="274.927" r="4" fill="#0" id="circle92"/>
+	<circle cx="405.921" cy="271.491" r="4" fill="#0" id="circle93"/>
+	<circle cx="192.087" cy="255.61" r="4" fill="#0" id="circle94"/>
+	<circle cx="188.837" cy="237.08" r="4" fill="#0" id="circle95"/>
+	<circle cx="188.899" cy="219.515" r="4" fill="#0" id="circle96"/>
+	<circle cx="192.729" cy="201.888" r="4" fill="#0" id="circle97"/>
+	<circle cx="202.478" cy="178.679" r="4" fill="#0" id="circle98"/>
+	<circle cx="221.542" cy="180.647" r="4" fill="#0" id="circle99"/>
+	<circle cx="238.843" cy="183.854" r="4" fill="#0" id="circle100"/>
+	<circle cx="261.322" cy="182.131" r="4" fill="#0" id="circle101"/>
+	<circle cx="279.795" cy="185.626" r="4" fill="#0" id="circle102"/>
+	<circle cx="300.182" cy="180.654" r="4" fill="#0" id="circle103"/>
+	<circle cx="313.034" cy="186.066" r="4" fill="#0" id="circle104"/>
+	<circle cx="335.397" cy="184.837" r="4" fill="#0" id="circle105"/>
+	<circle cx="353.604" cy="184.973" r="4" fill="#0" id="circle106"/>
+	<circle cx="369.866" cy="184.342" r="4" fill="#0" id="circle107"/>
+	<circle cx="391.892" cy="184.956" r="4" fill="#0" id="circle108"/>
+	<circle cx="414.364" cy="182.07" r="4" fill="#0" id="circle109"/>
+	<circle cx="10.7485" cy="410.305" r="4" fill="#0" id="circle110"/>
+	<circle cx="7.39549" cy="386.069" r="4" fill="#0" id="circle111"/>
+	<circle cx="10.3433" cy="365.903" r="4" fill="#0" id="circle112"/>
+	<circle cx="7.18669" cy="347.079" r="4" fill="#0" id="circle113"/>
+	<circle cx="7.67722" cy="322.993" r="4" fill="#0" id="circle114"/>
+	<circle cx="4.27906" cy="302.076" r="4" fill="#0" id="circle115"/>
+	<circle cx="8.6484" cy="281.162" r="4" fill="#0" id="circle116"/>
+	<circle cx="7.94292" cy="267.878" r="4" fill="#0" id="circle117"/>
+	<circle cx="8.58666" cy="236.505" r="4" fill="#0" id="circle118"/>
+	<circle cx="6.36758" cy="215.903" r="4" fill="#0" id="circle119"/>
+	<circle cx="6.21119" cy="193.469" r="4" fill="#0" id="circle120"/>
+	<circle cx="6.31187" cy="171.525" r="4" fill="#0" id="circle121"/>
+	<circle cx="4.65783" cy="151.761" r="4" fill="#0" id="circle122"/>
+	<circle cx="6.59679" cy="129.557" r="4" fill="#0" id="circle123"/>
+	<circle cx="8.09049" cy="105.495" r="4" fill="#0" id="circle124"/>
+	<circle cx="4.93201" cy="85.272" r="4" fill="#0" id="circle125"/>
+	<circle cx="7.2808" cy="65.3035" r="4" fill="#0" id="circle126"/>
+	<circle cx="35.0719" cy="32.4491" r="4" fill="#0" id="circle127"/>
+	<circle cx="57.4221" cy="34.5964" r="4" fill="#0" id="circle128"/>
+	<circle cx="77.9947" cy="36.7933" r="4" fill="#0" id="circle129"/>
+	<circle cx="97.3414" cy="33.3254" r="4" fill="#0" id="circle130"/>
+	<circle cx="117.329" cy="36.3977" r="4" fill="#0" id="circle131"/>
+	<circle cx="136.259" cy="37.6167" r="4" fill="#0" id="circle132"/>
+	<circle cx="164.018" cy="34.5215" r="4" fill="#0" id="circle133"/>
+	<circle cx="186.762" cy="40.1534" r="4" fill="#0" id="circle134"/>
+	<circle cx="215.406" cy="38.2283" r="4" fill="#0" id="circle135"/>
+	<circle cx="235.286" cy="36.5638" r="4" fill="#0" id="circle136"/>
+	<circle cx="256.573" cy="37.4614" r="4" fill="#0" id="circle137"/>
+	<circle cx="277.722" cy="34.8838" r="4" fill="#0" id="circle138"/>
+	<circle cx="301.572" cy="38.1731" r="4" fill="#0" id="circle139"/>
+	<circle cx="316.219" cy="39.5111" r="4" fill="#0" id="circle140"/>
+	<circle cx="339.281" cy="38.4448" r="4" fill="#0" id="circle141"/>
+	<circle cx="363.227" cy="38.9803" r="4" fill="#0" id="circle142"/>
+	<circle cx="377.043" cy="35.5131" r="4" fill="#0" id="circle143"/>
+	<circle cx="402.949" cy="35.8029" r="4" fill="#0" id="circle144"/>
+	<circle cx="437.251" cy="154.596" r="4" fill="#0" id="circle145"/>
+	<circle cx="431.492" cy="132.027" r="4" fill="#0" id="circle146"/>
+	<circle cx="427.473" cy="111.653" r="4" fill="#0" id="circle147"/>
+	<circle cx="429.346" cy="97.4234" r="4" fill="#0" id="circle148"/>
+	<circle cx="429.837" cy="74.3038" r="4" fill="#0" id="circle149"/>
+	<circle cx="433.404" cy="51.0952" r="4" fill="#0" id="circle150"/>
+	<circle cx="778.646" cy="430.636" r="4" fill="#0" id="circle151"/>
+	<circle cx="986.744" cy="434.066" r="4" fill="#0" id="circle152"/>
+	<circle cx="786.594" cy="278.835" r="4" fill="#0" id="circle153"/>
+	<circle cx="972.5" cy="275.975" r="4" fill="#0" id="circle154"/>
+	<circle cx="781.851" cy="408.883" r="4" fill="#0" id="circle155"/>
+	<circle cx="782.909" cy="393.539" r="4" fill="#0" id="circle156"/>
+	<circle cx="785.177" cy="367.491" r="4" fill="#0" id="circle157"/>
+	<circle cx="779.955" cy="350.765" r="4" fill="#0" id="circle158"/>
+	<circle cx="779.559" cy="325.002" r="4" fill="#0" id="circle159"/>
+	<circle cx="777.87" cy="303.983" r="4" fill="#0" id="circle160"/>
+	<circle cx="807.126" cy="276.628" r="4" fill="#0" id="circle161"/>
+	<circle cx="828.048" cy="274.772" r="4" fill="#0" id="circle162"/>
+	<circle cx="852.57" cy="270.472" r="4" fill="#0" id="circle163"/>
+	<circle cx="870.582" cy="268.946" r="4" fill="#0" id="circle164"/>
+	<circle cx="890.901" cy="271.172" r="4" fill="#0" id="circle165"/>
+	<circle cx="914.64" cy="269.763" r="4" fill="#0" id="circle166"/>
+	<circle cx="939.021" cy="274.526" r="4" fill="#0" id="circle167"/>
+	<circle cx="959.106" cy="272.198" r="4" fill="#0" id="circle168"/>
+	<circle cx="989.819" cy="413.124" r="4" fill="#0" id="circle169"/>
+	<circle cx="995.688" cy="393.819" r="4" fill="#0" id="circle170"/>
+	<circle cx="996" cy="369.047" r="4" fill="#0" id="circle171"/>
+	<circle cx="990.291" cy="354.853" r="4" fill="#0" id="circle172"/>
+	<circle cx="991.813" cy="338.207" r="4" fill="#0" id="circle173"/>
+	<circle cx="991.123" cy="314.084" r="4" fill="#0" id="circle174"/>
+	<circle cx="990.001" cy="302.119" r="4" fill="#0" id="circle175"/>
+	<circle cx="797.222" cy="434.023" r="4" fill="#0" id="circle176"/>
+	<circle cx="816.515" cy="439.657" r="4" fill="#0" id="circle177"/>
+	<circle cx="830.445" cy="435.001" r="4" fill="#0" id="circle178"/>
+	<circle cx="848.552" cy="438.004" r="4" fill="#0" id="circle179"/>
+	<circle cx="863.749" cy="436.434" r="4" fill="#0" id="circle180"/>
+	<circle cx="879.854" cy="437.953" r="4" fill="#0" id="circle181"/>
+	<circle cx="900.835" cy="438.445" r="4" fill="#0" id="circle182"/>
+	<circle cx="916.702" cy="436.198" r="4" fill="#0" id="circle183"/>
+	<circle cx="936.799" cy="440.937" r="4" fill="#0" id="circle184"/>
+	<circle cx="956.78" cy="441.1" r="4" fill="#0" id="circle185"/>
+	<circle cx="977.051" cy="442.039" r="4" fill="#0" id="circle186"/>
+	<circle cx="985.985" cy="672.619" r="4" fill="#0" id="circle187"/>
+	<circle cx="988.213" cy="517.375" r="4" fill="#0" id="circle188"/>
+	<circle cx="989.264" cy="653.649" r="4" fill="#0" id="circle189"/>
+	<circle cx="993.841" cy="634.96" r="4" fill="#0" id="circle190"/>
+	<circle cx="988.395" cy="613.747" r="4" fill="#0" id="circle191"/>
+	<circle cx="993.969" cy="597.367" r="4" fill="#0" id="circle192"/>
+	<circle cx="989.267" cy="583.325" r="4" fill="#0" id="circle193"/>
+	<circle cx="993.479" cy="561.894" r="4" fill="#0" id="circle194"/>
+	<circle cx="993.316" cy="537.991" r="4" fill="#0" id="circle195"/>
+	<circle cx="754.854" cy="505.642" r="4" fill="#0" id="circle196"/>
+	<circle cx="787.394" cy="511.364" r="4" fill="#0" id="circle197"/>
+	<circle cx="811.568" cy="512.587" r="4" fill="#0" id="circle198"/>
+	<circle cx="840.849" cy="518.889" r="4" fill="#0" id="circle199"/>
+	<circle cx="866.9" cy="519.122" r="4" fill="#0" id="circle200"/>
+	<circle cx="891.981" cy="520.842" r="4" fill="#0" id="circle201"/>
+	<circle cx="917.668" cy="522.049" r="4" fill="#0" id="circle202"/>
+	<circle cx="941.69" cy="516.973" r="4" fill="#0" id="circle203"/>
+	<circle cx="964.966" cy="519.559" r="4" fill="#0" id="circle204"/>
+	<circle cx="734.354" cy="491.198" r="4" fill="#0" id="circle205"/>
+	<circle cx="713.644" cy="476.499" r="4" fill="#0" id="circle206"/>
+	<circle cx="698.351" cy="455.468" r="4" fill="#0" id="circle207"/>
+	<circle cx="684.044" cy="438.787" r="4" fill="#0" id="circle208"/>
+	<circle cx="668.878" cy="416.345" r="4" fill="#0" id="circle209"/>
+	<circle cx="664.313" cy="394.01" r="4" fill="#0" id="circle210"/>
+	<circle cx="660.544" cy="371.608" r="4" fill="#0" id="circle211"/>
+	<circle cx="662.629" cy="344.162" r="4" fill="#0" id="circle212"/>
+	<circle cx="662.722" cy="325.264" r="4" fill="#0" id="circle213"/>
+	<circle cx="665.618" cy="307.636" r="4" fill="#0" id="circle214"/>
+	<circle cx="677.536" cy="280.37" r="4" fill="#0" id="circle215"/>
+	<circle cx="681.339" cy="263.183" r="4" fill="#0" id="circle216"/>
+	<circle cx="692.655" cy="249.54" r="4" fill="#0" id="circle217"/>
+	<circle cx="702.478" cy="231.246" r="4" fill="#0" id="circle218"/>
+	<circle cx="714.723" cy="216.606" r="4" fill="#0" id="circle219"/>
+	<circle cx="726.663" cy="200.801" r="4" fill="#0" id="circle220"/>
+	<circle cx="745.038" cy="188.897" r="4" fill="#0" id="circle221"/>
+	<circle cx="762.271" cy="179.63" r="4" fill="#0" id="circle222"/>
+	<circle cx="782.233" cy="170.945" r="4" fill="#0" id="circle223"/>
+	<circle cx="801.996" cy="168.734" r="4" fill="#0" id="circle224"/>
+	<circle cx="825.058" cy="164.581" r="4" fill="#0" id="circle225"/>
+	<circle cx="850.831" cy="163.229" r="4" fill="#0" id="circle226"/>
+	<circle cx="875.883" cy="168.418" r="4" fill="#0" id="circle227"/>
+	<circle cx="899.429" cy="181.951" r="4" fill="#0" id="circle228"/>
+	<circle cx="917.975" cy="194.202" r="4" fill="#0" id="circle229"/>
+	<circle cx="936.366" cy="209.184" r="4" fill="#0" id="circle230"/>
+	<circle cx="957.142" cy="240.692" r="4" fill="#0" id="circle231"/>
+	<circle cx="971.595" cy="249.29" r="4" fill="#0" id="circle232"/>
+	<circle cx="973.686" cy="227.909" r="4" fill="#0" id="circle233"/>
+	<circle cx="974.269" cy="211.675" r="4" fill="#0" id="circle234"/>
+	<circle cx="973.696" cy="194.06" r="4" fill="#0" id="circle235"/>
+	<circle cx="974.82" cy="172.421" r="4" fill="#0" id="circle236"/>
+	<circle cx="971.66" cy="150.783" r="4" fill="#0" id="circle237"/>
+	<circle cx="973.744" cy="132.195" r="4" fill="#0" id="circle238"/>
+	<circle cx="975.676" cy="108.149" r="4" fill="#0" id="circle239"/>
+	<circle cx="976.075" cy="85.4063" r="4" fill="#0" id="circle240"/>
+	<circle cx="971.1" cy="67.7104" r="4" fill="#0" id="circle241"/>
+	<circle cx="518.105" cy="211.092" r="4" fill="#0" id="circle242"/>
+	<circle cx="527.531" cy="187.32" r="4" fill="#0" id="circle243"/>
+	<circle cx="536.626" cy="158.522" r="4" fill="#0" id="circle244"/>
+	<circle cx="556.807" cy="142.88" r="4" fill="#0" id="circle245"/>
+	<circle cx="566.215" cy="119.663" r="4" fill="#0" id="circle246"/>
+	<circle cx="580.507" cy="104.375" r="4" fill="#0" id="circle247"/>
+	<circle cx="596.905" cy="91.0964" r="4" fill="#0" id="circle248"/>
+	<circle cx="617.619" cy="74.6242" r="4" fill="#0" id="circle249"/>
+	<circle cx="632.143" cy="57.9039" r="4" fill="#0" id="circle250"/>
+	<circle cx="652.246" cy="47.195" r="4" fill="#0" id="circle251"/>
+	<circle cx="676.552" cy="34.4624" r="4" fill="#0" id="circle252"/>
+	<circle cx="697.657" cy="27.8614" r="4" fill="#0" id="circle253"/>
+	<circle cx="723.104" cy="16.0622" r="4" fill="#0" id="circle254"/>
+	<circle cx="746.093" cy="8.36323" r="4" fill="#0" id="circle255"/>
+	<circle cx="764.447" cy="5.73355" r="4" fill="#0" id="circle256"/>
+	<circle cx="785.501" cy="7.18181" r="4" fill="#0" id="circle257"/>
+	<circle cx="805.528" cy="6.69497" r="4" fill="#0" id="circle258"/>
+	<circle cx="827.07" cy="4.30002" r="4" fill="#0" id="circle259"/>
+	<circle cx="854.001" cy="4" r="4" fill="#0" id="circle260"/>
+	<circle cx="872.642" cy="16.5606" r="4" fill="#0" id="circle261"/>
+	<circle cx="895.017" cy="21.1101" r="4" fill="#0" id="circle262"/>
+	<circle cx="916.07" cy="31.4992" r="4" fill="#0" id="circle263"/>
+	<circle cx="935.724" cy="40.2751" r="4" fill="#0" id="circle264"/>
+	<circle cx="956.181" cy="53.2552" r="4" fill="#0" id="circle265"/>
+	<circle cx="505.699" cy="234.447" r="4" fill="#0" id="circle266"/>
+	<circle cx="493.042" cy="252.653" r="4" fill="#0" id="circle267"/>
+	<circle cx="484.744" cy="285.059" r="4" fill="#0" id="circle268"/>
+	<circle cx="481.604" cy="311.241" r="4" fill="#0" id="circle269"/>
+	<circle cx="478.988" cy="339.383" r="4" fill="#0" id="circle270"/>
+	<circle cx="479.408" cy="370.052" r="4" fill="#0" id="circle271"/>
+	<circle cx="484.276" cy="399.265" r="4" fill="#0" id="circle272"/>
+	<circle cx="485.981" cy="421.581" r="4" fill="#0" id="circle273"/>
+	<circle cx="491.485" cy="446.118" r="4" fill="#0" id="circle274"/>
+	<circle cx="508.272" cy="469.522" r="4" fill="#0" id="circle275"/>
+	<circle cx="515.735" cy="494.628" r="4" fill="#0" id="circle276"/>
+	<circle cx="525.163" cy="516.725" r="4" fill="#0" id="circle277"/>
+	<circle cx="545.785" cy="535.593" r="4" fill="#0" id="circle278"/>
+	<circle cx="567.396" cy="560.387" r="4" fill="#0" id="circle279"/>
+	<circle cx="582.137" cy="579.786" r="4" fill="#0" id="circle280"/>
+	<circle cx="600.56" cy="596.904" r="4" fill="#0" id="circle281"/>
+	<circle cx="617.206" cy="614.282" r="4" fill="#0" id="circle282"/>
+	<circle cx="639.074" cy="628.526" r="4" fill="#0" id="circle283"/>
+	<circle cx="657.894" cy="634.907" r="4" fill="#0" id="circle284"/>
+	<circle cx="680.255" cy="651.846" r="4" fill="#0" id="circle285"/>
+	<circle cx="699.296" cy="657.118" r="4" fill="#0" id="circle286"/>
+	<circle cx="724.234" cy="667.573" r="4" fill="#0" id="circle287"/>
+	<circle cx="748.399" cy="670.257" r="4" fill="#0" id="circle288"/>
+	<circle cx="774.719" cy="674.858" r="4" fill="#0" id="circle289"/>
+	<circle cx="800.093" cy="674.651" r="4" fill="#0" id="circle290"/>
+	<circle cx="826.074" cy="675.235" r="4" fill="#0" id="circle291"/>
+	<circle cx="849.682" cy="677.833" r="4" fill="#0" id="circle292"/>
+	<circle cx="875.68" cy="679.487" r="4" fill="#0" id="circle293"/>
+	<circle cx="897.145" cy="683.784" r="4" fill="#0" id="circle294"/>
+	<circle cx="913.828" cy="681.285" r="4" fill="#0" id="circle295"/>
+	<circle cx="940.102" cy="677.684" r="4" fill="#0" id="circle296"/>
+	<circle cx="967.071" cy="680.053" r="4" fill="#0" id="circle297"/>
+	<circle cx="988.587" cy="275.296" r="4" fill="#0" id="circle298"/>
+	<circle cx="946.694" cy="228.283" r="4" fill="#0" id="circle299"/>
+	</g>
+</svg>

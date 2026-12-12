@@ -1,0 +1,19 @@
+--- a/src/CurveBenchmark.cpp
++++ b/src/CurveBenchmark.cpp	2026-12-09 15:27:42.839432752 +0530
+@@ -1895,7 +1895,16 @@
+ 	string filename = infilename.substr(0, infilename.find_last_of("."));
+ 
+ 	if (outfile->count > 0)
++	{
+ 		writeEdgeFile(string(*outfile->filename), edges);
++		// [curverecon patch] also write the vertex coordinates the edges index into: denoising/simplifying
++		// methods (fitconnect, stretchdenoise, optimaltransport) move or replace the input points.
++		vector<CBPoint> &outPts = (newPoints.size() == 0) ? points : newPoints;
++		ofstream vf(string(*outfile->filename) + ".pts");
++		vf << std::setprecision(9);
++		for (auto &p:outPts)
++			vf << p.x << " " << p.y << endl;
++	}
+ 
+ 	// output SVG file
+ 	if (visfile->count > 0)

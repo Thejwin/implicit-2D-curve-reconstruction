@@ -1,0 +1,82 @@
+diff --git a/src/Makefile b/src/Makefile
+index aa4d630..213652e 100644
+--- a/src/Makefile
++++ b/src/Makefile
+@@ -1,19 +1,19 @@
+ all: TestReconstruct2D
+ 
+ TestReconstruct2D: TestReconstruct2D.o Reconstruct2D.o circle.o PrecTimer.o
+-	g++ -g -o TestReconstruct2D TestReconstruct2D.o Reconstruct2D.o circle.o PrecTimer.o -lglut -lpng -lann -lGL -lGLU -lGLEW -lCGAL -lgmp
++	g++ -g -o TestReconstruct2D TestReconstruct2D.o Reconstruct2D.o circle.o PrecTimer.o -lglut -lpng -lann -lGL -lGLU -lGLEW -lgmp
+ 
+ TestReconstruct2D.o: TestReconstruct2D.cpp
+-	g++ -std=c++11 -g -c -I. TestReconstruct2D.cpp
++	g++ -g -c -I. TestReconstruct2D.cpp
+ 
+ Reconstruct2D.o: Reconstruct2D.cpp
+-	g++ -std=c++11 -g -c -I. Reconstruct2D.cpp
++	g++ -g -c -I. Reconstruct2D.cpp
+ 
+ circle.o: circle.cpp
+-	g++ -std=c++11 -g -c -I. circle.cpp
++	g++ -g -c -I. circle.cpp
+ 
+ PrecTimer.o: PrecTimer.cpp
+-	g++ -std=c++11 -g -c -I. PrecTimer.cpp
++	g++ -g -c -I. PrecTimer.cpp
+ 
+ clean:
+ 	rm -rf *o TestReconstruct2D
+diff --git a/src/Reconstruct2D.cpp b/src/Reconstruct2D.cpp
+index 2ed274e..ead9e14 100644
+--- a/src/Reconstruct2D.cpp
++++ b/src/Reconstruct2D.cpp
+@@ -12,6 +12,9 @@
+ using namespace std;
+ using namespace casa;
+ 
++namespace fitconnect
++{
++
+ const bool DEBUG = false;
+ //const bool DEBUG = true;
+ 
+@@ -3362,3 +3365,5 @@ vector<PointsEnum> Reconstruct2D::getPointClassification()
+ {
+ 	return pClasses;
+ }
++
++}
+diff --git a/src/Reconstruct2D.h b/src/Reconstruct2D.h
+index ab02327..d9f3acd 100644
+--- a/src/Reconstruct2D.h
++++ b/src/Reconstruct2D.h
+@@ -23,6 +23,9 @@
+ 
+ using namespace std;
+ 
++namespace fitconnect
++{
++
+ typedef enum { CONFORMING, NONCONFORMING, NOISY, OUTLIER, SHARP, FITTED, NONFITTED } PointsEnum;
+ typedef enum { UNIJECTIVE, BIJECTIVE } EdgeEnum;
+ 
+@@ -67,4 +70,6 @@ struct Node
+ 	vector<pair<NodePtr, int> > neighbors;
+ };
+ 
++}
++
+ #endif /* RECONSTRUCT2D_H_ */
+diff --git a/src/TestReconstruct2D.cpp b/src/TestReconstruct2D.cpp
+index 9da5d70..94939f7 100644
+--- a/src/TestReconstruct2D.cpp
++++ b/src/TestReconstruct2D.cpp
+@@ -17,6 +17,7 @@
+ #include "Reconstruct2D.h"
+ 
+ using namespace std;
++using namespace fitconnect;
+ 
+ #define INIT_WIDTH 704	// for screen height of 768 not to squash square window
+ #define INIT_HEIGHT 704
