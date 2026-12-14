@@ -13,19 +13,25 @@ from torch.utils.data import DataLoader, Dataset
 
 from .data import inside, random_training_sample, stable_seed
 from .features import build_graph
-from .geometry import sample_closed
+from .geometry import sample_closed, sample_open
 from .methods import to_batch
 from .models import build_model
 
 
-def occupancy_queries(curves, rng, n_q=1024):
+def occupancy_queries(curves, rng, n_q=1024, closed=None):
+    if closed is None:
+        closed = [True] * len(curves)
     nu = n_q // 2
     Qu = rng.uniform(-0.5, 0.5, (nu, 2))
     c = rng.integers(0, len(curves), n_q - nu)
-    Qb = np.vstack([sample_closed(curves[k], rng.uniform(0, 1, 1)) for k in c])
+    Qb = np.vstack([
+        sample_closed(curves[k], rng.uniform(0, 1, 1)) if closed[k]
+        else sample_open(curves[k], rng.uniform(0, 1, 1))
+        for k in c
+    ])
     Qb = np.clip(Qb + rng.normal(0, 1, Qb.shape) * rng.choice([0.005, 0.01, 0.03], (len(Qb), 1)), -0.5, 0.5)
     Q = np.vstack([Qu, Qb]).astype(np.float32)
-    return Q, inside(curves, Q).astype(np.float32)
+    return Q, inside(curves, Q, closed=closed).astype(np.float32)
 
 
 class SyntheticGraphs(Dataset):
@@ -42,7 +48,7 @@ class SyntheticGraphs(Dataset):
         rng = np.random.default_rng(stable_seed(self.seed, 0 if self.fixed else self.epoch, i))
         s = random_training_sample(rng, self.cfg)
         g = build_graph(s['P'], s)
-        q = occupancy_queries(s['curves'], rng, self.n_q)
+        q = occupancy_queries(s['curves'], rng, self.n_q, closed=s.get('closed'))
         return g, q
 
 

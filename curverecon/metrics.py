@@ -31,8 +31,9 @@ def region_mask(polylines, closed):
 
 def evaluate(recon: Recon, sample: dict, gt_dense: np.ndarray | None = None, gt_mask=None) -> dict:
     curves = sample['curves']
+    gt_closed = sample.get('closed', [True] * len(curves))
     if gt_dense is None:
-        gt_dense = sample_polylines(curves, [True] * len(curves), 4000)
+        gt_dense = sample_polylines(curves, gt_closed, 4000)
     S = sample_polylines(recon.polylines, recon.closed, 4000) if not recon.failed else np.zeros((0, 2))
     r = {}
     if len(S):
@@ -67,7 +68,8 @@ def evaluate(recon: Recon, sample: dict, gt_dense: np.ndarray | None = None, gt_
     r['failed'] = float(recon.failed)
 
     if recon.edges is not None and not recon.failed:
-        G = gt_edges(sample['param'], sample['curve_id'])
+        closed_ids = {i for i, c in enumerate(gt_closed) if c}
+        G = gt_edges(sample['param'], sample['curve_id'], closed_ids=closed_ids)
         E = unique_edges(recon.edges)
         m = max(len(sample['P']), 1)
         g_code = set((G[:, 0] * m + G[:, 1]).tolist())

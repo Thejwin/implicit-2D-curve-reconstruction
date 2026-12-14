@@ -63,7 +63,9 @@ def build_graph(P: np.ndarray, sample: dict | None = None) -> dict:
     g = dict(P=P.astype(np.float32), edges=E.astype(np.int64), node_feat=node, edge_feat=edge,
              spacing=s_glob)
     if sample is not None:
-        G = gt_edges(sample['param'], sample['curve_id'])
+        closed_ids = ({i for i, c in enumerate(sample['closed']) if c}
+                      if 'closed' in sample else None)
+        G = gt_edges(sample['param'], sample['curve_id'], closed_ids=closed_ids)
         g['edge_y'] = _mask_from(E, G).astype(np.float32) if len(E) else np.zeros(0, np.float32)
         g['gt_edges'] = G
         g['node_y'] = (sample['curve_id'] >= 0).astype(np.float32)

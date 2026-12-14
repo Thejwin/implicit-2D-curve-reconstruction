@@ -31,9 +31,10 @@ def draw(ax, smp, rec=None, title=None, metric=None):
     ax.scatter(P[~out, 0], P[~out, 1], s=2.5, c=PT, lw=0, zorder=1)
     ax.scatter(P[out, 0], P[out, 1], s=4, c=OUTL, marker='x', lw=0.6, zorder=1)
     if rec is None:  # ground truth panel
-        for G in smp['curves']:
-            H = np.vstack([G, G[:1]])
-            ax.plot(H[:, 0], H[:, 1], c=GT, lw=1.2, zorder=2)
+        gt_closed = smp.get('closed', [True] * len(smp['curves']))
+        for G, c in zip(smp['curves'], gt_closed):
+            H = np.vstack([G, G[:1]]) if c else G
+            ax.plot(H[:, 0], H[:, 1], c=GT if c else OPEN, lw=1.2, zorder=2)
     elif rec is not False:
         for L, c in zip(rec.polylines, rec.closed):
             H = np.vstack([L, L[:1]]) if c else L

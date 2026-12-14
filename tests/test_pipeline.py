@@ -3,7 +3,8 @@ import numpy as np
 import torch
 
 from curverecon import methods as M
-from curverecon.data import random_training_sample, sample_scene
+from curverecon.data import (inside, random_open_curve, random_scene,
+                             random_self_intersecting_curve, random_training_sample, sample_scene)
 from curverecon.decode import extract_curves
 from curverecon.features import EDGE_FEATS, NODE_FEATS, build_graph
 from curverecon.geometry import arclength_resample, edges_to_polylines, gt_edges
@@ -97,6 +98,45 @@ def test_gt_edges_counts():
 def test_resample_length():
     G = arclength_resample(circle(50), 100)
     assert G.shape == (100, 2)
+
+
+def test_open_curve_generation_and_gt_edges():
+    rng = np.random.default_rng(7)
+    G = random_open_curve(rng)
+    s = sample_scene([G], rng, 60, closed=[False])
+    g = build_graph(s['P'], s)
+    assert s['closed'] == [False]
+    assert g['n_gt_edges'] == len(s['P']) - 1
+    Q = np.zeros((16, 2))
+    assert not inside(s['curves'], Q, closed=s['closed']).any()
+
+
+def test_multiply_connected_scene():
+    rng = np.random.default_rng(11)
+    curves, closed = random_scene(rng, p_two=0.0, p_hole=0.0, p_multi_conn=1.0, p_open=0.0, p_self_intersect=0.0)
+    assert len(curves) >= 3 and all(closed)
+    s = sample_scene(curves, rng, 200, closed=closed)
+    g = build_graph(s['P'], s)
+    assert g['n_gt_edges'] == len(s['P'])
+
+
+def test_self_intersecting_and_mixed_training_samples():
+    from shapely.geometry import LinearRing, LineString
+    rng = np.random.default_rng(13)
+    G, is_closed = random_self_intersecting_curve(rng)
+    geom = LinearRing(G) if is_closed else LineString(G)
+    assert not geom.is_simple
+    for mode_cfg in (
+        dict(p_two=0.0, p_hole=0.0, p_multi_conn=0.0, p_open=1.0, p_self_intersect=0.0),
+        dict(p_two=0.0, p_hole=0.0, p_multi_conn=1.0, p_open=0.0, p_self_intersect=0.0),
+        dict(p_two=0.0, p_hole=0.0, p_multi_conn=0.0, p_open=0.0, p_self_intersect=1.0),
+    ):
+        s = random_training_sample(rng, mode_cfg)
+        g = build_graph(s['P'], s)
+        q = occupancy_queries(s['curves'], rng, 64, closed=s['closed'])
+        assert g['node_feat'].shape == (len(s['P']), len(NODE_FEATS))
+        assert g['edge_feat'].shape == (len(g['edges']), len(EDGE_FEATS))
+        assert q[0].shape == (64, 2) and q[1].shape == (64,)
 
 
 torch.set_num_threads(2)

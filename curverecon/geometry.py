@@ -28,6 +28,12 @@ def closed_cumlen(G: np.ndarray):
     return H, np.r_[0.0, np.cumsum(seg)]
 
 
+def open_cumlen(G: np.ndarray):
+    """Open polyline G (M,2) -> (G, cumulative arclength (M,))."""
+    seg = np.linalg.norm(np.diff(G, axis=0), axis=1)
+    return G, np.r_[0.0, np.cumsum(seg)]
+
+
 def polyline_length(L: np.ndarray, closed: bool) -> float:
     H = np.vstack([L, L[:1]]) if closed else L
     return float(np.linalg.norm(np.diff(H, axis=0), axis=1).sum())
@@ -40,8 +46,17 @@ def sample_closed(G: np.ndarray, t: np.ndarray) -> np.ndarray:
     return np.c_[np.interp(s, cum, H[:, 0]), np.interp(s, cum, H[:, 1])]
 
 
-def arclength_resample(G: np.ndarray, n: int) -> np.ndarray:
-    return sample_closed(G, np.arange(n) / n)
+def sample_open(G: np.ndarray, t: np.ndarray) -> np.ndarray:
+    """Points at arclength fractions t in [0,1] along open polyline G."""
+    H, cum = open_cumlen(G)
+    s = np.clip(np.asarray(t), 0.0, 1.0) * cum[-1]
+    return np.c_[np.interp(s, cum, H[:, 0]), np.interp(s, cum, H[:, 1])]
+
+
+def arclength_resample(G: np.ndarray, n: int, closed: bool = True) -> np.ndarray:
+    if closed:
+        return sample_closed(G, np.arange(n) / n)
+    return sample_open(G, np.linspace(0.0, 1.0, n))
 
 
 def sample_polylines(polylines, closed, n: int = 2000) -> np.ndarray:
