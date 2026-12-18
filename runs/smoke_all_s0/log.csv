@@ -1,0 +1,2 @@
+epoch,time,train_occ,train_prox,train_edge,train_node,train_deg,train_offset,train_total,val_occ,val_prox,val_edge,val_node,val_deg,val_offset,val_total,val_edge_f1
+1,6.7,0.69966,0.6894,0.87137,0.71458,1.49527,2.17692,3.79086,0.69841,0.68697,0.80087,0.62736,1.45329,3.32692,4.26584,0.03178

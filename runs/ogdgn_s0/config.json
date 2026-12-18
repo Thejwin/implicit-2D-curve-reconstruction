@@ -1,0 +1,44 @@
+{
+  "name": "ogdgn",
+  "model": {
+    "model": "ogdgn",
+    "grid": 64,
+    "c_pt": 64,
+    "c_feat": 32,
+    "hidden": 128,
+    "fourier": 6,
+    "mp_layers": 4,
+    "use_grid": true,
+    "use_field": true,
+    "use_classical": true,
+    "use_offset": true,
+    "field_delta": 1.5
+  },
+  "data": {
+    "n_min": 40,
+    "n_max": 900,
+    "p_clean": 0.35,
+    "sigma_max": 0.02,
+    "p_no_outlier": 0.6,
+    "outlier_max": 0.1,
+    "p_nonuniform": 0.3,
+    "p_two": 0.25,
+    "p_hole": 0.15
+  },
+  "train": {
+    "train_size": 4000,
+    "val_size": 400,
+    "epochs": 40,
+    "batch_size": 16,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "loss_weights": {
+      "edge": 1.0,
+      "edge_pos_weight": 2.0,
+      "occ": 1.0,
+      "node": 0.2,
+      "offset": 0.5
+    }
+  },
+  "seed": 0
+}
