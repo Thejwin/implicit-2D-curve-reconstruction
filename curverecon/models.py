@@ -126,34 +126,46 @@ class OGDGN(nn.Module):
     """Proposed: Occupancy-Guided Delaunay Graph Network."""
 
     def __init__(self, grid=64, c_pt=64, c_feat=32, hidden=128, fourier=6, mp_layers=4,
-                 use_grid=True, use_field=True, use_classical=True, use_offset=True, field_delta=1.5, **_):
+                 use_grid=True, use_field=True, use_classical=True, use_offset=True, field_delta=1.5,
+                 use_prox=False, use_deg=False, **_):
         super().__init__()
         self.use_grid, self.use_field, self.use_classical, self.use_offset = use_grid, use_field, use_classical, use_offset
+        self.use_prox, self.use_deg = use_prox, use_deg
         self.field_delta = field_delta / grid
-        if use_grid or use_field:
+        if use_grid or use_field or use_prox:
             self.occ = OccNet(grid, c_pt, c_feat, hidden, fourier)
+        if use_prox:
+            self.prox_dec = mlp([c_feat + self.occ.ff.dim, hidden, hidden, hidden, 1], norm=False)
         cf = c_feat if use_grid else 0
         H = hidden
+        field_dim = (5 if use_field else 0) + (4 if (use_field and use_prox) else 0)
         self.node_in = mlp([len(NODE_FEATS) + cf, H, H], last_act=True)
-        self.edge_in = mlp([len(EDGE_FEATS) + (5 if use_field else 0) + cf, H, H], last_act=True)
+        self.edge_in = mlp([len(EDGE_FEATS) + field_dim + cf, H, H], last_act=True)
         self.phi_e = nn.ModuleList([mlp([3 * H, H, H]) for _ in range(mp_layers)])
         self.phi_h = nn.ModuleList([mlp([3 * H, H, H]) for _ in range(mp_layers)])
         self.head_e = mlp([2 * H, H, 1])
         self.head_n = mlp([H, H // 2, 1])
         self.head_o = mlp([H, H // 2, 2])
+        if use_deg:
+            self.head_deg = mlp([H, H // 2, 4])
         mask = torch.ones(len(EDGE_FEATS))
         if not use_classical:
             mask[CLASSICAL_EDGE_IDX] = 0
         self.register_buffer('edge_feat_mask', mask)
 
+    def _prox_logits(self, fmap, Q, q_batch):
+        return self.prox_dec(torch.cat([sample_grid(fmap, Q, q_batch), self.occ.ff(Q)], -1)).squeeze(-1)
+
     def forward(self, b):
         P, batch, B, E = b['P'], b['batch'], b['B'], b['edges']
         out = {}
         fmap = None
-        if self.use_grid or self.use_field:
+        if self.use_grid or self.use_field or self.use_prox:
             fmap = self.occ.encode(P, batch, B)
             if 'Q' in b:
                 out['occ'] = self.occ.occ_logits(fmap, b['Q'], b['q_batch'])
+                if self.use_prox:
+                    out['prox'] = self._prox_logits(fmap, b['Q'], b['q_batch'])
         a, c = E[:, 0], E[:, 1]
         eb = batch[a]
         node_parts = [b['node_feat']]
@@ -168,10 +180,17 @@ class OGDGN(nn.Module):
             t = t / t.norm(dim=1, keepdim=True).clamp_min(1e-9)
             nrm = torch.stack([-t[:, 1], t[:, 0]], 1) * self.field_delta
             probe = torch.cat([mid + nrm, mid - nrm, mid], 0)
-            o = torch.sigmoid(self.occ.occ_logits(fmap, probe, eb.repeat(3))).view(3, -1).T
+            pb = eb.repeat(3)
+            o = torch.sigmoid(self.occ.occ_logits(fmap, probe, pb)).view(3, -1).T
             hi, lo = torch.maximum(o[:, 0], o[:, 1]), torch.minimum(o[:, 0], o[:, 1])
             # a curve edge separates inside from outside: hi ~ 1, lo ~ 0, mid ~ 0.5
             edge_parts.append(torch.stack([hi, lo, hi - lo, o[:, 2], (o[:, 2] - 0.5).abs()], 1))
+            if self.use_prox:
+                pr = torch.sigmoid(self._prox_logits(fmap, probe, pb)).view(3, -1).T
+                p_hi = torch.maximum(pr[:, 0], pr[:, 1])
+                p_lo = torch.minimum(pr[:, 0], pr[:, 1])
+                # curve-proximity ridge: high at mid, lower off-curve along the normal
+                edge_parts.append(torch.stack([pr[:, 2], p_hi, p_lo, pr[:, 2] - 0.5 * (p_hi + p_lo)], 1))
         if self.use_grid:
             edge_parts.append(sample_grid(fmap, mid, eb))
         e = self.edge_in(torch.cat(edge_parts, -1))
@@ -188,6 +207,8 @@ class OGDGN(nn.Module):
             h = h + phi_h(torch.cat([h, mean, mx], -1))
         out['edge'] = self.head_e(torch.cat([e, h[a] + h[c]], -1)).squeeze(-1)
         out['node'] = self.head_n(h).squeeze(-1)
+        if self.use_deg:
+            out['node_deg'] = self.head_deg(h)
         if self.use_offset:
             out['offset'] = 0.05 * torch.tanh(self.head_o(h))
         out['fmap'] = fmap

@@ -9,11 +9,12 @@ import time
 import numpy as np
 import torch
 import torch.nn.functional as F
+from scipy.spatial import cKDTree
 from torch.utils.data import DataLoader, Dataset
 
 from .data import inside, random_training_sample, stable_seed
 from .features import build_graph
-from .geometry import sample_closed, sample_open
+from .geometry import sample_closed, sample_open, sample_polylines
 from .methods import to_batch
 from .models import build_model
 
@@ -34,6 +35,21 @@ def occupancy_queries(curves, rng, n_q=1024, closed=None):
     return Q, inside(curves, Q, closed=closed).astype(np.float32)
 
 
+def field_queries(curves, rng, n_q=1024, closed=None, band=0.025):
+    """Query points with both inside/outside occupancy and universal curve-proximity targets."""
+    if closed is None:
+        closed = [True] * len(curves)
+    Q, occ_y = occupancy_queries(curves, rng, n_q, closed=closed)
+    dense = sample_polylines(curves, closed, 2000)
+    if len(dense):
+        d = cKDTree(dense).query(Q)[0]
+        prox_y = np.exp(- (d / band) ** 2).astype(np.float32)
+    else:
+        prox_y = np.zeros(len(Q), dtype=np.float32)
+    occ_valid = float(all(closed))
+    return Q, occ_y, prox_y, occ_valid
+
+
 class SyntheticGraphs(Dataset):
     """On-the-fly synthetic samples. Deterministic per (seed, epoch, index)."""
 
@@ -48,7 +64,7 @@ class SyntheticGraphs(Dataset):
         rng = np.random.default_rng(stable_seed(self.seed, 0 if self.fixed else self.epoch, i))
         s = random_training_sample(rng, self.cfg)
         g = build_graph(s['P'], s)
-        q = occupancy_queries(s['curves'], rng, self.n_q, closed=s.get('closed'))
+        q = field_queries(s['curves'], rng, self.n_q, closed=s.get('closed'))
         return g, q
 
 
@@ -60,15 +76,30 @@ def compute_loss(model_kind, out, b, w):
     logs = {}
     loss = 0.0
     if 'occ' in out:
-        l_occ = F.binary_cross_entropy_with_logits(out['occ'], b['occ_y'])
-        loss = loss + w.get('occ', 1.0) * l_occ
-        logs['occ'] = l_occ.item()
+        if 'occ_valid' in b:
+            m_occ = b['occ_valid'][b['q_batch']] > 0.5
+            if m_occ.any():
+                l_occ = F.binary_cross_entropy_with_logits(out['occ'][m_occ], b['occ_y'][m_occ])
+                loss = loss + w.get('occ', 1.0) * l_occ
+                logs['occ'] = l_occ.item()
+        else:
+            l_occ = F.binary_cross_entropy_with_logits(out['occ'], b['occ_y'])
+            loss = loss + w.get('occ', 1.0) * l_occ
+            logs['occ'] = l_occ.item()
+    if 'prox' in out and 'prox_y' in b:
+        l_prox = F.binary_cross_entropy_with_logits(out['prox'], b['prox_y'])
+        loss = loss + w.get('prox', 1.0) * l_prox
+        logs['prox'] = l_prox.item()
     if model_kind == 'ogdgn':
         pw = torch.tensor(w.get('edge_pos_weight', 2.0), device=out['edge'].device)
         l_e = F.binary_cross_entropy_with_logits(out['edge'], b['edge_y'], pos_weight=pw)
         l_n = F.binary_cross_entropy_with_logits(out['node'], b['node_y'])
         loss = loss + w.get('edge', 1.0) * l_e + w.get('node', 0.2) * l_n
         logs.update(edge=l_e.item(), node=l_n.item())
+        if 'node_deg' in out and 'node_deg_y' in b:
+            l_d = F.cross_entropy(out['node_deg'], b['node_deg_y'])
+            loss = loss + w.get('deg', 0.2) * l_d
+            logs['deg'] = l_d.item()
         if 'offset' in out:
             m = b['node_y'] > 0.5
             if m.any():

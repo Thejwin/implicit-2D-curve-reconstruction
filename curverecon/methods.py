@@ -129,12 +129,18 @@ def to_batch(graphs, device, with_targets=False, queries=None):
     b = dict(P=t(Ps), batch=t(bs, torch.long), node_feat=t(nf), edge_feat=t(ef),
              edges=t(es, torch.long).view(-1, 2), edge_batch=t(eb, torch.long), B=len(graphs))
     if queries is not None:
-        b['Q'] = t([q for q, _ in queries]).view(-1, 2)
-        b['q_batch'] = t([np.full(len(q), i) for i, (q, _) in enumerate(queries)], torch.long)
-        b['occ_y'] = t([y for _, y in queries])
+        b['Q'] = t([q[0] for q in queries]).view(-1, 2)
+        b['q_batch'] = t([np.full(len(q[0]), i) for i, q in enumerate(queries)], torch.long)
+        b['occ_y'] = t([q[1] for q in queries])
+        if len(queries[0]) >= 3:
+            b['prox_y'] = t([q[2] for q in queries])
+        if len(queries[0]) >= 4:
+            b['occ_valid'] = torch.as_tensor([q[3] for q in queries], dtype=torch.float32, device=device)
     if with_targets:
         b['edge_y'] = t([g['edge_y'] for g in graphs])
         b['node_y'] = t([g['node_y'] for g in graphs])
+        if 'node_deg_y' in graphs[0]:
+            b['node_deg_y'] = t([g['node_deg_y'] for g in graphs], torch.long)
         b['offset_y'] = t([g['offset_y'] for g in graphs]).view(-1, 2)
     return b
 
@@ -212,9 +218,12 @@ def ogdgn(ckpt, decode='topo', denoise=True, tau=0.5, tau_low=0.1, bridge_factor
         prob, node_prob = 1 / (1 + np.exp(-out['edge'])), 1 / (1 + np.exp(-out['node']))
         offset = out['offset'] if (denoise and 'offset' in out) else None
         if decode == 'topo':
+            deg_pred = out['node_deg'].argmax(-1) if 'node_deg' in out else None
+            is_general = bool(cfg.get('use_prox', False) or cfg.get('use_deg', False))
             E = extract_curves(X, g['edges'], prob, node_prob, tau=tau, tau_low=tau_low,
                                bridge_factor=bridge_factor, min_component=min_component, close_frac=close_frac,
-                               spacing=g['spacing'])
+                               spacing=g['spacing'], node_deg=deg_pred,
+                               allow_open=is_general, allow_nonmanifold=is_general)
         else:
             E = threshold_edges(g['edges'], prob, tau)
         rec = recon_from_edges(X, E, offset)
@@ -254,5 +263,7 @@ def gt_recon(sample) -> Recon:
     """Oracle: ground-truth connectivity on the (possibly noisy) input points - an upper bound for
     interpolating methods."""
     from .geometry import gt_edges
-    return recon_from_edges(sample['P'], gt_edges(sample['param'], sample['curve_id']))
+    closed_ids = ({i for i, c in enumerate(sample['closed']) if c}
+                  if 'closed' in sample else None)
+    return recon_from_edges(sample['P'], gt_edges(sample['param'], sample['curve_id'], closed_ids=closed_ids))
 

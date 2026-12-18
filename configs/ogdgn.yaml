@@ -12,6 +12,8 @@ model:
   use_field: true      # ablation: occupancy probes across each edge
   use_classical: true  # ablation: crust / NN-crust / Gabriel / beta-skeleton indicator features
   use_offset: true     # ablation: denoising head
+  use_prox: true       # universal curve-proximity field (works for open, closed & self-intersecting)
+  use_deg: true        # per-node degree class head (outlier / endpoint / manifold / junction)
   field_delta: 1.5     # probe distance in grid cells
 data:                  # synthetic training distribution
   n_min: 40
@@ -33,4 +35,4 @@ train:
   batch_size: 16
   lr: 1.0e-3
   weight_decay: 1.0e-4
-  loss_weights: {edge: 1.0, edge_pos_weight: 2.0, occ: 1.0, node: 0.2, offset: 0.5}
+  loss_weights: {edge: 1.0, edge_pos_weight: 2.0, occ: 1.0, prox: 1.0, node: 0.2, deg: 0.2, offset: 0.5}

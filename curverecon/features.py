@@ -69,6 +69,12 @@ def build_graph(P: np.ndarray, sample: dict | None = None) -> dict:
         g['edge_y'] = _mask_from(E, G).astype(np.float32) if len(E) else np.zeros(0, np.float32)
         g['gt_edges'] = G
         g['node_y'] = (sample['curve_id'] >= 0).astype(np.float32)
+        deg = np.zeros(n, dtype=np.int64)
+        if len(G):
+            np.add.at(deg, G[:, 0], 1)
+            np.add.at(deg, G[:, 1], 1)
+        deg[sample['curve_id'] < 0] = 0
+        g['node_deg_y'] = np.clip(deg, 0, 3)
         g['offset_y'] = (sample['foot'] - P).astype(np.float32)
         g['n_gt_edges'] = len(G)
     return g

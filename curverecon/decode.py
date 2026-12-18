@@ -38,8 +38,9 @@ class _DSU:
 
 
 def extract_curves(P, edges, prob, node_prob=None, tau=0.5, tau_low=0.1, node_tau=0.5, min_cycle=4,
-                   min_component=4, bridge_factor=3.0, close_frac=0.1, spacing=None, return_phases=False):
-    """Return the selected edges (K,2) forming a set of disjoint paths/cycles.
+                   min_component=4, bridge_factor=3.0, close_frac=0.1, spacing=None, return_phases=False,
+                   node_deg=None, allow_open=False, allow_nonmanifold=False):
+    """Return the selected edges (K,2) forming a set of paths/cycles (or non-manifold graphs).
 
     With return_phases=True also returns, per selected edge, the phase that added it (1, 2, 3 = bridge,
     4 = loop closing) and the edges dropped as tiny components.
@@ -49,13 +50,23 @@ def extract_curves(P, edges, prob, node_prob=None, tau=0.5, tau_low=0.1, node_ta
     if len(edges) == 0:
         return (empty, np.zeros(0, int), empty) if return_phases else empty
     alive = np.ones(n, bool) if node_prob is None else node_prob >= node_tau
+    max_deg = np.full(n, 2, int)
+    if allow_nonmanifold:
+        if node_deg is not None:
+            max_deg[node_deg == 3] = 4
+        else:
+            max_deg[:] = 4
+    true_end = (node_deg == 1) if (allow_open and node_deg is not None) else np.zeros(n, bool)
+
     deg = np.zeros(n, int)
     dsu = _DSU(n)
     chosen, phase_of = [], []
     cur = [1]
 
-    def try_add(a, b, extend_only=False):
-        if not (alive[a] and alive[b]) or deg[a] >= 2 or deg[b] >= 2:
+    def try_add(a, b, extend_only=False, edge_prob=1.0):
+        ma = 4 if (allow_nonmanifold and edge_prob >= max(tau, 0.7)) else max_deg[a]
+        mb = 4 if (allow_nonmanifold and edge_prob >= max(tau, 0.7)) else max_deg[b]
+        if not (alive[a] and alive[b]) or deg[a] >= ma or deg[b] >= mb:
             return False
         if extend_only and deg[a] == 0 and deg[b] == 0:
             return False
@@ -71,18 +82,18 @@ def extract_curves(P, edges, prob, node_prob=None, tau=0.5, tau_low=0.1, node_ta
     for k in order:
         if prob[k] < tau:
             break
-        try_add(*edges[k])
+        try_add(*edges[k], edge_prob=float(prob[k]))
     cur[0] = 2
     for k in order:
         if prob[k] < tau_low:
             break
         if tau_low <= prob[k] < tau:
-            try_add(*edges[k], extend_only=True)
+            try_add(*edges[k], extend_only=True, edge_prob=float(prob[k]))
 
-    # phase 3: bridge open ends
+    # phase 3: bridge open ends (skipping vertices predicted as true open-curve endpoints)
     cur[0] = 3
     if bridge_factor and bridge_factor > 0:
-        ends = np.flatnonzero((deg == 1) & alive)
+        ends = np.flatnonzero((deg == 1) & alive & (~true_end))
         if len(ends) >= 2:
             sp = spacing if spacing is not None else _spacing(P)
             tree = cKDTree(P[ends])
@@ -92,12 +103,11 @@ def extract_curves(P, edges, prob, node_prob=None, tau=0.5, tau_low=0.1, node_ta
                 for i in np.argsort(d):
                     try_add(ends[pairs[i, 0]], ends[pairs[i, 1]])
 
-    # phase 3b: close nearly-closed chains. Under noise a long chain often misses a single edge;
-    # join its two ends if the gap is small compared with the chain's own length.
+    # phase 3b: close nearly-closed chains (skipped for open-curve mode without endpoint predictions).
     cur[0] = 4
-    if close_frac and close_frac > 0:
+    if close_frac and close_frac > 0 and not (allow_open and node_deg is None):
         sp = spacing if spacing is not None else _spacing(P)
-        ends = np.flatnonzero((deg == 1) & alive)
+        ends = np.flatnonzero((deg == 1) & alive & (~true_end))
         by_root = {}
         for v in ends:
             by_root.setdefault(dsu.find(int(v)), []).append(v)

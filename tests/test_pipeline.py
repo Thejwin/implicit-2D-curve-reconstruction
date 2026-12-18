@@ -10,7 +10,7 @@ from curverecon.features import EDGE_FEATS, NODE_FEATS, build_graph
 from curverecon.geometry import arclength_resample, edges_to_polylines, gt_edges
 from curverecon.metrics import evaluate
 from curverecon.models import OGDGN, OccNet
-from curverecon.train import occupancy_queries
+from curverecon.train import compute_loss, field_queries, occupancy_queries
 
 
 def circle(n=200, r=0.35):
@@ -137,6 +137,42 @@ def test_self_intersecting_and_mixed_training_samples():
         assert g['node_feat'].shape == (len(s['P']), len(NODE_FEATS))
         assert g['edge_feat'].shape == (len(g['edges']), len(EDGE_FEATS))
         assert q[0].shape == (64, 2) and q[1].shape == (64,)
+
+
+def test_extended_ogdgn_forward_backward_and_loss():
+    rng = np.random.default_rng(21)
+    graphs, qs = [], []
+    for p_open in (0.0, 1.0):
+        s = random_training_sample(rng, dict(p_two=0.0, p_hole=0.0, p_multi_conn=0.0,
+                                             p_open=p_open, p_self_intersect=0.0))
+        graphs.append(build_graph(s['P'], s))
+        qs.append(field_queries(s['curves'], rng, 64, closed=s['closed']))
+    b = M.to_batch(graphs, 'cpu', with_targets=True, queries=qs)
+    model = OGDGN(grid=32, hidden=32, mp_layers=2, use_prox=True, use_deg=True)
+    out = model(b)
+    assert 'prox' in out and 'node_deg' in out
+    loss, logs = compute_loss('ogdgn', out, b, dict(occ=1.0, prox=1.0, deg=0.2))
+    loss.backward()
+    assert 'prox' in logs and 'deg' in logs and 'occ' in logs
+
+
+def test_decoder_open_and_nonmanifold():
+    # Open U-shape: endpoints must stay open when node_deg marks them as 1
+    P = np.array([[0.0, 0.0], [0.0, 0.2], [0.2, 0.2], [0.2, 0.0],
+                  [0.05, 0.0], [0.15, 0.0], [0.0, 0.1], [0.2, 0.1]])[:4]
+    edges = np.array([[0, 1], [1, 2], [2, 3], [0, 3]])
+    prob = np.array([0.95, 0.95, 0.95, 0.05])
+    node_deg = np.array([1, 2, 2, 1])
+    E = extract_curves(P, edges, prob, node_deg=node_deg, allow_open=True, min_component=3)
+    assert len(E) == 3
+
+    # Cross (+) junction: center vertex 0 has degree 4
+    Pc = np.array([[0.0, 0.0], [-0.1, 0.0], [0.1, 0.0], [0.0, -0.1], [0.0, 0.1]])
+    ec = np.array([[0, 1], [0, 2], [0, 3], [0, 4]])
+    pc = np.array([0.95, 0.95, 0.95, 0.95])
+    Ec = extract_curves(Pc, ec, pc, node_deg=np.array([3, 1, 1, 1, 1]),
+                        allow_open=True, allow_nonmanifold=True, min_component=2)
+    assert len(Ec) == 4
 
 
 torch.set_num_threads(2)
