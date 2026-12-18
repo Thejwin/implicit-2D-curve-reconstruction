@@ -23,6 +23,7 @@ Start training the proposed model:
 
 ```powershell
 python scripts/train.py --config configs/ogdgn.yaml --seed 0
+python scripts/train.py --config configs/ogdgn.yaml --seed 0 --name ogdgn_all
 ```
 
 Training uses synthetic data and does not require downloading the benchmark. For benchmark evaluation, download its data with `bash scripts/get_data.sh` from Git Bash or WSL. To run the included external algorithms as well, build them with `bash scripts/build_benchmark.sh` after installing the system dependencies described at the top of that script.
